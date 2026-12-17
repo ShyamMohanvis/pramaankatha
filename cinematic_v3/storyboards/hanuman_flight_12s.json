@@ -1,0 +1,78 @@
+{
+  "episode_id": "pk_hanuman_flight_v3_poc",
+  "story_id": "ramayana_hanuman_ocean_crossing",
+  "title": "Hanuman's Monumental Ocean Leap (Phase 1 Visual POC)",
+  "source": "Valmiki Ramayana, Sundara Kanda, Sarga 1",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_s": 12.0,
+  "ambience": "wind/coastal_ocean_wind.wav",
+  "sfx_events": [
+    {"rel_path": "impacts/monumental_launch_thud.wav", "start_s": 3.0, "volume": 0.72},
+    {"rel_path": "wind/deep_leap_whoosh.wav", "start_s": 3.2, "volume": 0.65}
+  ],
+  "cta_keyword": "KATHA",
+  "scenes": [
+    {
+      "id": "s01",
+      "start_s": 0.0,
+      "duration_s": 2.0,
+      "pose_state": "preparation_closeup",
+      "shot_size": "closeup",
+      "camera_angle": "eye_level",
+      "navarasa": "Veera",
+      "camera": "closeup_breathing_resolve",
+      "narration": "महेंद्र पर्वत पर मौन संकल्प।",
+      "acceptance_criteria": "Detailed face, wind-blown hair/sash, determined gaze toward horizon."
+    },
+    {
+      "id": "s02",
+      "start_s": 2.0,
+      "duration_s": 2.0,
+      "pose_state": "crouch_and_takeoff",
+      "shot_size": "medium",
+      "camera_angle": "low_angle",
+      "navarasa": "Veera",
+      "camera": "motivated_shake_launch",
+      "narration": "और धरती को चीरती हुई छलांग!",
+      "acceptance_criteria": "Volume-preserving squash-to-stretch, cliff shockwave, upward fist thrust."
+    },
+    {
+      "id": "s03",
+      "start_s": 4.0,
+      "duration_s": 3.0,
+      "pose_state": "forward_flight",
+      "shot_size": "medium_full",
+      "camera_angle": "dynamic_diagonal",
+      "navarasa": "Veera",
+      "camera": "ocean_tracking",
+      "narration": "सौ योजन के सागर पर पवनपुत्र का वेग।",
+      "acceptance_criteria": "Aerodynamic forward lean, 6-segment tail trailing, 6-layer ocean parallax."
+    },
+    {
+      "id": "s04",
+      "start_s": 7.0,
+      "duration_s": 3.0,
+      "pose_state": "banking_arc",
+      "shot_size": "wide",
+      "camera_angle": "high_tracking",
+      "navarasa": "Adbhuta",
+      "camera": "sweeping_arc",
+      "narration": "न कोई संशय, न कोई भय — केवल श्रीराम काज।",
+      "acceptance_criteria": "Smooth banking arc, cloud/speed-streak parallax, clear silhouette."
+    },
+    {
+      "id": "s05",
+      "start_s": 10.0,
+      "duration_s": 2.0,
+      "pose_state": "heroic_wide",
+      "shot_size": "extreme_wide",
+      "camera_angle": "heroic_horizon",
+      "navarasa": "Adbhuta",
+      "camera": "scale_pullback",
+      "narration": "कमेंट करें कथा।",
+      "acceptance_criteria": "Immense ocean scale, blazing sun horizon, readable 48px KATHA CTA."
+    }
+  ]
+}
