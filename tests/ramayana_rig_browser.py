@@ -14,8 +14,9 @@ const fs=require('node:fs'), path=require('node:path'), assert=require('node:ass
 const {pathToFileURL}=require('node:url'), {chromium}=require('playwright-core');
 (async()=>{
  const [stage,render]=process.argv.slice(1);
- const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',
-   args:['--disable-background-networking','--disable-component-update','--disable-accelerated-2d-canvas']});
+ const exePath = process.env.CHROME_PATH || (fs.existsSync('C:/Program Files/Google/Chrome/Application/chrome.exe') ? 'C:/Program Files/Google/Chrome/Application/chrome.exe' : undefined);
+ const browser=await chromium.launch({...(exePath ? {executablePath: exePath} : {}),
+   args:['--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--disable-component-update','--disable-accelerated-2d-canvas']});
  try {
   const context=await browser.newContext({offline:true,viewport:{width:1080,height:1920}});
   const page=await context.newPage();
@@ -91,13 +92,28 @@ const {pathToFileURL}=require('node:url'), {chromium}=require('playwright-core')
 
 
 def run(mode="test"):
-    cache = Path(os.environ["LOCALAPPDATA"]) / "npm-cache/_npx"
-    installed = sorted(cache.glob("*/node_modules/@esbuild/win32-x64/esbuild.exe"))
-    esbuild = shutil.which("esbuild") or str(installed[0])
+    esbuild_local = ROOT / "node_modules" / ".bin" / ("esbuild.cmd" if os.name == "nt" else "esbuild")
+    if esbuild_local.is_file():
+        esbuild = str(esbuild_local)
+    elif shutil.which("esbuild"):
+        esbuild = str(shutil.which("esbuild"))
+    else:
+        cache = Path(os.environ.get("LOCALAPPDATA", "")) / "npm-cache/_npx"
+        installed = sorted(cache.glob("*/node_modules/@esbuild/win32-x64/esbuild.exe")) if cache.is_dir() else []
+        esbuild = str(installed[0])
     with tempfile.TemporaryDirectory(prefix="pk-rig-") as directory:
         work = Path(directory)
         stage = work / "stage.html"
-        shutil.copyfile(ROOT / "renders/daily_full_episodes/stage.html", stage)
+        src_stage = ROOT / "renders/daily_full_episodes/stage.html"
+        if src_stage.is_file():
+            shutil.copyfile(src_stage, stage)
+        else:
+            stage.write_text(
+                '<!DOCTYPE html><html><body style="margin:0;background:#000">'
+                '<canvas id="previewCanvas" width="1080" height="1920"></canvas>'
+                '<script src="daily_full_bundle.js"></script></body></html>',
+                encoding="utf-8",
+            )
         source = work / "rig.ts"
         scene = (ROOT / "src/renderer/scenes/daily_scenes/scenes_ramayana_six_beats.ts").as_posix()
         rig = (ROOT / "src/renderer/characters/premium/hanuman_premium.ts").as_posix()

@@ -44,10 +44,12 @@ def compute_scene_cache_key(
     height: int,
     fps: int,
     fonts_hash: str,
+    episode_id: str = "",
 ) -> str:
     payload = json.dumps(
         {
             "renderer_version": RENDERER_VERSION,
+            "episode_id": episode_id,
             "bundle_sha": bundle_sha,
             "scene": scene,
             "width": width,
@@ -107,6 +109,7 @@ def build_stage_bundle(entry_ts: Path, stage_dir: Path) -> tuple[Path, str]:
 
 
 def _render_single_scene(
+    episode_id: str,
     scene_idx: int,
     scene: dict[str, Any],
     stage_html: Path,
@@ -125,6 +128,8 @@ def _render_single_scene(
         str(stage_html),
         "--out",
         str(cache_mp4),
+        "--episode",
+        episode_id,
         "--scene-idx",
         str(scene_idx),
         "--frames",
@@ -182,10 +187,11 @@ def render_episode(
     browser_path = find_browser(REPO_ROOT)
 
     scenes = sb["scenes"]
+    episode_id = sb["episode_id"]
     scene_outputs: list[tuple[int, dict[str, Any], Path, bool]] = []
     for idx, sc in enumerate(scenes):
-        key = compute_scene_cache_key(bundle_sha, sc, width, height, fps, fonts_hash)
-        sc_mp4 = scenes_cache_dir / f"{sc['id']}_{key[:16]}.mp4"
+        key = compute_scene_cache_key(bundle_sha, sc, width, height, fps, fonts_hash, episode_id=episode_id)
+        sc_mp4 = scenes_cache_dir / f"{episode_id}_{sc['id']}_{key[:16]}.mp4"
         need_render = (not use_cache) or (not sc_mp4.is_file()) or (only_scenes is not None and sc["id"] in only_scenes)
         if only_scenes is not None and sc["id"] not in only_scenes and sc_mp4.is_file():
             need_render = False
@@ -197,11 +203,11 @@ def render_episode(
 
     if effective_conc == 1 or len(to_render) <= 1:
         for idx, sc, sc_mp4, _ in to_render:
-            scene_stats.append(_render_single_scene(idx, sc, stage_html, sc_mp4, width, height, fps, browser_path))
+            scene_stats.append(_render_single_scene(episode_id, idx, sc, stage_html, sc_mp4, width, height, fps, browser_path))
     else:
         with concurrent.futures.ThreadPoolExecutor(max_workers=effective_conc) as pool:
             futs = [
-                pool.submit(_render_single_scene, idx, sc, stage_html, sc_mp4, width, height, fps, browser_path)
+                pool.submit(_render_single_scene, episode_id, idx, sc, stage_html, sc_mp4, width, height, fps, browser_path)
                 for idx, sc, sc_mp4, _ in to_render
             ]
             for fut in concurrent.futures.as_completed(futs):
@@ -245,6 +251,7 @@ def render_episode(
         out_wav=audio_wav,
         total_duration_s=float(sb["duration_s"]),
         ambience_rel=sb.get("ambience", "wind/coastal_ocean_wind.wav"),
+        sfx_events=sb.get("sfx_events"),
     )
 
     # Atomic final mux

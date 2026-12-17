@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Source-grounded Mythological Story Intelligence Database for PramaanKatha."""
+"""Source-grounded Mythological Story Intelligence Database (V2)."""
 
 from __future__ import annotations
 
@@ -12,7 +12,13 @@ import sqlite3
 from pathlib import Path
 from typing import Any
 
+import sys
 REPO_ROOT = Path(os.environ.get("PRAMAANKATHA_ROOT", Path(__file__).resolve().parent.parent))
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from scripts.story_corpus_seed import VERIFIED_CORPUS
+
 DEFAULT_DB = REPO_ROOT / "intelligence" / "story_intelligence.sqlite"
 
 EPISTEMIC_TYPES = (
@@ -23,132 +29,22 @@ EPISTEMIC_TYPES = (
     "unverified",
 )
 
-SEED_STORIES: list[dict[str, Any]] = [
-    {
-        "story_id": "ramayana_hanuman_jambavan_kishkindha",
-        "title": "Jambavan Awakens Hanuman's Forgotten Strength",
-        "tradition": "Ramayan",
-        "characters": ["Hanuman", "Jambavan", "Angada"],
-        "relationships": ["Jambavan -> mentor/elder to Hanuman", "Hanuman -> devotee of Rama"],
-        "emotional_themes": ["self-doubt", "awakening", "humility", "courage", "devotion"],
-        "narrative_arc": "Despair at the southern ocean shore -> Elder's reminder of true nature -> Inner awakening -> Monumental leap",
-        "hook_opportunity": "Why did the strongest warrior in Kishkindha sit silent on the shore, thinking he was weak?",
-        "cta_keyword": "KATHA",
-        "status": "benchmark_ready",
-        "sources": [
-            {
-                "source_name": "Valmiki Ramayana",
-                "edition": "Critical / Gita Press / IIT Kanpur Valmiki Ramayana",
-                "chapter_or_verse": "Kishkindha Kanda, Sarga 66-67",
-                "source_url": "https://www.valmikiramayan.net/utf8/kish/sarga66/kishkindha_66_frame.htm",
-                "epistemic_class": "textual",
-                "verified_details": "When the vanara search party despairs before the 100-yojana southern ocean, Jambavan reminds Hanuman of his childhood leap toward the sun, his curse of forgetting his strength until reminded, and his lineage as Vayu's son.",
-                "adaptation_notes": "Condensed into 6 visual beats (~48s) focusing on emotional stillness, Jambavan's counsel, and Hanuman's rising resolve.",
-                "uncertain_details": "Exact visual details of Mahendragiri cliff vegetation are stylized artistically.",
-            }
-        ],
-    },
-    {
-        "story_id": "bhagavata_krishna_sudama_tandula",
-        "title": "Krishna Welcomes Sudama and the Handful of Parched Rice",
-        "tradition": "Puranic (Bhagavata Purana)",
-        "characters": ["Krishna", "Sudama", "Susheela", "Rukmini"],
-        "relationships": ["Krishna & Sudama -> childhood gurukula friends", "Susheela -> Sudama's wife"],
-        "emotional_themes": ["friendship", "dignity in poverty", "unconditional love", "gratitude"],
-        "narrative_arc": "Poverty & Susheela's counsel -> Hesitant journey with cloth-wrapped tandula -> Royal welcome without judgment -> Quiet transformation",
-        "hook_opportunity": "He hid a torn bundle of cheap rice behind his back in a golden palace — what Krishna did next broke every royal rule.",
-        "cta_keyword": "KATHA",
-        "status": "published_reference",
-        "sources": [
-            {
-                "source_name": "Shrimad Bhagavata Purana",
-                "edition": "Gita Press / Bhaktivedanta VedaBase",
-                "chapter_or_verse": "Skandha 10, Adhyaya 80-81",
-                "source_url": "https://vedabase.io/en/library/sb/10/80/",
-                "epistemic_class": "textual",
-                "verified_details": "Sudama travels to Dvaraka with four handfuls of flat rice (prithuka/tandula) tied in a tattered cloth. Krishna personally washes his feet and eats the rice with joy.",
-                "adaptation_notes": "Uses Susheela's named portrayal from regional/devotional retellings while anchoring palace reception in Skandha 10.80-81.",
-                "uncertain_details": "The name 'Susheela' for Sudama's wife is common in later devotional tradition rather than explicit in every Bhagavata recension.",
-            }
-        ],
-    },
-    {
-        "story_id": "upanishad_nachiketa_yama",
-        "title": "Nachiketa's Three Questions to Yama",
-        "tradition": "Upanishadic (Katha Upanishad)",
-        "characters": ["Nachiketa", "Yama", "Vajasravasa"],
-        "relationships": ["Vajasravasa -> father of Nachiketa", "Yama -> teacher of Nachiketa"],
-        "emotional_themes": ["fearlessness", "truth-seeking", "detachment", "wisdom"],
-        "narrative_arc": "Young boy sent to Yama's door -> Waits 3 nights unfed -> Rejects wealth for knowledge of what lies beyond death",
-        "hook_opportunity": "A boy waited three nights at the door of Death without food — and refused every kingdom offered to him.",
-        "cta_keyword": "KATHA",
-        "status": "ready",
-        "sources": [
-            {
-                "source_name": "Katha Upanishad",
-                "edition": "Krishna Yajurveda / Gita Press / Radhakrishnan",
-                "chapter_or_verse": "Adhyaya 1, Valli 1",
-                "source_url": "https://sacred-texts.com/hin/upan/katha.htm",
-                "epistemic_class": "textual",
-                "verified_details": "Nachiketa waits three nights in Yama's abode, receives three boons, and uses the third boon to ask about the nature of the Self beyond death.",
-                "adaptation_notes": "Focus on the stillness of the three-night vigil and the rejection of worldly temptations.",
-                "uncertain_details": "Architectural depiction of Yama's threshold is artistic interpretation.",
-            }
-        ],
-    },
-    {
-        "story_id": "mahabharata_karna_kavacha_kundala",
-        "title": "Karna Gives Away His Kavacha and Kundala",
-        "tradition": "Mahabharat",
-        "characters": ["Karna", "Indra", "Surya"],
-        "relationships": ["Surya -> father/warning voice to Karna", "Indra -> disguised as Brahmin"],
-        "emotional_themes": ["generosity", "honor", "inevitability", "sacrifice"],
-        "narrative_arc": "Surya's warning in a dream -> Indra arrives in Brahmin guise -> Karna knowingly cuts away his birth-armor to keep his vow",
-        "hook_opportunity": "He knew the Brahmin was Indra in disguise, and he knew it would cost him his life — yet Karna still reached for his blade.",
-        "cta_keyword": "KATHA",
-        "status": "published_reference",
-        "sources": [
-            {
-                "source_name": "Mahabharata",
-                "edition": "BORI Critical Edition / K.M. Ganguli",
-                "chapter_or_verse": "Vana Parva (Aranyaka Parva), Kundalaharana Upaparva",
-                "source_url": "https://sacred-texts.com/hin/m03/m03298.htm",
-                "epistemic_class": "textual",
-                "verified_details": "Forewarned by Surya, Karna still honors his vow never to turn away a Brahmin at midday worship, gifting his innate armor and earrings in exchange for the Vasavi Shakti.",
-                "adaptation_notes": "Emphasizes the internal conflict between survival and sworn dharma.",
-                "uncertain_details": "Exact river-bank setting details vary across retellings.",
-            }
-        ],
-    },
-    {
-        "story_id": "bhagavata_gajendra_moksha",
-        "title": "Gajendra's Surrender in the Lotus Lake",
-        "tradition": "Puranic (Bhagavata Purana)",
-        "characters": ["Gajendra", "Vishnu", "Makara"],
-        "relationships": ["Gajendra -> devotee", "Vishnu -> protector"],
-        "emotional_themes": ["helplessness", "surrender", "ego dissolution", "grace"],
-        "narrative_arc": "Mighty elephant trapped for years -> Herd departs -> Pride dissolves into offering a single lotus -> Instant grace",
-        "hook_opportunity": "Strength failed. Family left. Only when he stopped fighting and offered one lotus did the universe answer.",
-        "cta_keyword": "KATHA",
-        "status": "ready",
-        "sources": [
-            {
-                "source_name": "Shrimad Bhagavata Purana",
-                "edition": "Gita Press / Bhaktivedanta VedaBase",
-                "chapter_or_verse": "Skandha 8, Adhyaya 2-4",
-                "source_url": "https://vedabase.io/en/library/sb/8/2/",
-                "epistemic_class": "textual",
-                "verified_details": "After a thousand-year struggle with the crocodile at Trikuta's lake, Gajendra recites a hymn of surrender offering a lotus, and Vishnu arrives on Garuda.",
-                "adaptation_notes": "High-contrast water/lotus lighting progression from struggle to stillness.",
-                "uncertain_details": "Visual rendering of Trikuta mountain is stylized.",
-            }
-        ],
-    },
-]
+STOPWORDS = {"the", "a", "an", "of", "and", "in", "to", "on", "for", "with", "his", "her", "from", "by"}
 
 
 def _normalize_topic(text: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", text.lower())).strip()
+
+
+def _content_tokens(text: str) -> set[str]:
+    return {t for t in _normalize_topic(text).split() if t and t not in STOPWORDS}
+
+
+def semantic_similarity(title_a: str, title_b: str) -> float:
+    ta, tb = _content_tokens(title_a), _content_tokens(title_b)
+    if not ta or not tb:
+        return 0.0
+    return len(ta & tb) / len(ta | tb)
 
 
 def init_db(db_path: Path = DEFAULT_DB) -> sqlite3.Connection:
@@ -162,9 +58,15 @@ def init_db(db_path: Path = DEFAULT_DB) -> sqlite3.Connection:
             title TEXT NOT NULL,
             topic_hash TEXT NOT NULL,
             tradition TEXT NOT NULL,
+            chronology TEXT NOT NULL DEFAULT '',
             characters_json TEXT NOT NULL,
             relationships_json TEXT NOT NULL,
             emotional_themes_json TEXT NOT NULL,
+            navarasa TEXT NOT NULL DEFAULT 'Shanta',
+            moral_significance TEXT NOT NULL DEFAULT '',
+            regional_variations TEXT NOT NULL DEFAULT '',
+            narrative_conflicts TEXT NOT NULL DEFAULT '',
+            visual_opportunities TEXT NOT NULL DEFAULT '',
             narrative_arc TEXT NOT NULL,
             hook_opportunity TEXT NOT NULL,
             cta_keyword TEXT NOT NULL DEFAULT 'KATHA',
@@ -172,6 +74,20 @@ def init_db(db_path: Path = DEFAULT_DB) -> sqlite3.Connection:
         )
         """
     )
+    # Migrate V1 databases missing V2 columns cleanly
+    existing_cols = {r["name"] for r in conn.execute("PRAGMA table_info(stories)").fetchall()}
+    v2_cols = {
+        "chronology": "TEXT NOT NULL DEFAULT ''",
+        "navarasa": "TEXT NOT NULL DEFAULT 'Shanta'",
+        "moral_significance": "TEXT NOT NULL DEFAULT ''",
+        "regional_variations": "TEXT NOT NULL DEFAULT ''",
+        "narrative_conflicts": "TEXT NOT NULL DEFAULT ''",
+        "visual_opportunities": "TEXT NOT NULL DEFAULT ''",
+    }
+    for col, ddl in v2_cols.items():
+        if col not in existing_cols:
+            conn.execute(f"ALTER TABLE stories ADD COLUMN {col} {ddl}")
+
     conn.execute(
         """
         CREATE TABLE IF NOT EXISTS sources (
@@ -193,6 +109,41 @@ def init_db(db_path: Path = DEFAULT_DB) -> sqlite3.Connection:
     return conn
 
 
+def check_duplicate(conn: sqlite3.Connection, title: str, *, exclude_id: str = "") -> dict[str, Any]:
+    h = hashlib.sha256(_normalize_topic(title).encode("utf-8")).hexdigest()[:16]
+    row = conn.execute(
+        "SELECT story_id, title, status FROM stories WHERE topic_hash = ? AND story_id != ?",
+        (h, exclude_id),
+    ).fetchone()
+    if row:
+        return {
+            "duplicate": True,
+            "match_type": "exact_hash",
+            "similarity": 1.0,
+            "existing_story_id": row["story_id"],
+            "existing_title": row["title"],
+            "status": row["status"],
+        }
+    # Semantic similarity check
+    best_sim = 0.0
+    best_row = None
+    for r in conn.execute("SELECT story_id, title, status FROM stories WHERE story_id != ?", (exclude_id,)).fetchall():
+        sim = semantic_similarity(title, r["title"])
+        if sim > best_sim:
+            best_sim = sim
+            best_row = r
+    if best_row and best_sim >= 0.72:
+        return {
+            "duplicate": True,
+            "match_type": "semantic_similarity",
+            "similarity": round(best_sim, 3),
+            "existing_story_id": best_row["story_id"],
+            "existing_title": best_row["title"],
+            "status": best_row["status"],
+        }
+    return {"duplicate": False, "topic_hash": h, "max_similarity": round(best_sim, 3)}
+
+
 def add_story(conn: sqlite3.Connection, story: dict[str, Any]) -> dict[str, Any]:
     required = ("story_id", "title", "tradition", "characters", "emotional_themes", "narrative_arc", "hook_opportunity")
     for field in required:
@@ -210,28 +161,34 @@ def add_story(conn: sqlite3.Connection, story: dict[str, Any]) -> dict[str, Any]
         if not src.get("source_name") or not src.get("verified_details"):
             raise ValueError("Each source must have source_name and verified_details.")
 
-    topic_hash = hashlib.sha256(_normalize_topic(story["title"]).encode("utf-8")).hexdigest()[:16]
-    # Duplicate-topic prevention by normalized title hash (for different story_id)
-    dup = conn.execute(
-        "SELECT story_id, title FROM stories WHERE topic_hash = ? AND story_id != ?",
-        (topic_hash, story["story_id"]),
-    ).fetchone()
-    if dup:
-        raise ValueError(f"Duplicate topic detected: '{story['title']}' matches existing '{dup['story_id']}' ({dup['title']})")
+    dup = check_duplicate(conn, story["title"], exclude_id=story["story_id"])
+    if dup["duplicate"]:
+        raise ValueError(
+            f"Duplicate topic detected ({dup['match_type']}, sim={dup['similarity']}): "
+            f"'{story['title']}' matches '{dup['existing_story_id']}'"
+        )
 
+    topic_hash = hashlib.sha256(_normalize_topic(story["title"]).encode("utf-8")).hexdigest()[:16]
     conn.execute(
         """
         INSERT INTO stories (
-            story_id, title, topic_hash, tradition, characters_json, relationships_json,
-            emotional_themes_json, narrative_arc, hook_opportunity, cta_keyword, status
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            story_id, title, topic_hash, tradition, chronology, characters_json, relationships_json,
+            emotional_themes_json, navarasa, moral_significance, regional_variations,
+            narrative_conflicts, visual_opportunities, narrative_arc, hook_opportunity, cta_keyword, status
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         ON CONFLICT(story_id) DO UPDATE SET
             title = excluded.title,
             topic_hash = excluded.topic_hash,
             tradition = excluded.tradition,
+            chronology = excluded.chronology,
             characters_json = excluded.characters_json,
             relationships_json = excluded.relationships_json,
             emotional_themes_json = excluded.emotional_themes_json,
+            navarasa = excluded.navarasa,
+            moral_significance = excluded.moral_significance,
+            regional_variations = excluded.regional_variations,
+            narrative_conflicts = excluded.narrative_conflicts,
+            visual_opportunities = excluded.visual_opportunities,
             narrative_arc = excluded.narrative_arc,
             hook_opportunity = excluded.hook_opportunity,
             cta_keyword = excluded.cta_keyword,
@@ -242,9 +199,15 @@ def add_story(conn: sqlite3.Connection, story: dict[str, Any]) -> dict[str, Any]
             story["title"],
             topic_hash,
             story["tradition"],
+            story.get("chronology", ""),
             json.dumps(story["characters"], ensure_ascii=False),
             json.dumps(story.get("relationships", []), ensure_ascii=False),
             json.dumps(story["emotional_themes"], ensure_ascii=False),
+            story.get("navarasa", "Shanta"),
+            story.get("moral_significance", ""),
+            story.get("regional_variations", ""),
+            story.get("narrative_conflicts", ""),
+            story.get("visual_opportunities", ""),
             story["narrative_arc"],
             story["hook_opportunity"],
             story.get("cta_keyword", "KATHA"),
@@ -279,9 +242,9 @@ def add_story(conn: sqlite3.Connection, story: dict[str, Any]) -> dict[str, Any]
 def seed_database(db_path: Path = DEFAULT_DB) -> int:
     conn = init_db(db_path)
     try:
-        for s in SEED_STORIES:
+        for s in VERIFIED_CORPUS:
             add_story(conn, s)
-        return len(SEED_STORIES)
+        return len(VERIFIED_CORPUS)
     finally:
         conn.close()
 
@@ -295,15 +258,21 @@ def search_stories(conn: sqlite3.Connection, query: str = "", tradition: str = "
         if t and t not in r["tradition"].lower():
             continue
         srcs = [dict(s) for s in conn.execute("SELECT * FROM sources WHERE story_id = ?", (r["story_id"],)).fetchall()]
-        if verified_only and not any(s["epistemic_class"] == "textual" for s in srcs):
+        if verified_only and not any(s["epistemic_class"] in ("textual", "later_retelling") for s in srcs):
             continue
         item = {
             "story_id": r["story_id"],
             "title": r["title"],
             "tradition": r["tradition"],
+            "chronology": r["chronology"],
             "characters": json.loads(r["characters_json"]),
             "relationships": json.loads(r["relationships_json"]),
             "emotional_themes": json.loads(r["emotional_themes_json"]),
+            "navarasa": r["navarasa"],
+            "moral_significance": r["moral_significance"],
+            "regional_variations": r["regional_variations"],
+            "narrative_conflicts": r["narrative_conflicts"],
+            "visual_opportunities": r["visual_opportunities"],
             "narrative_arc": r["narrative_arc"],
             "hook_opportunity": r["hook_opportunity"],
             "cta_keyword": r["cta_keyword"],
@@ -318,31 +287,37 @@ def search_stories(conn: sqlite3.Connection, query: str = "", tradition: str = "
     return results
 
 
-def check_duplicate(conn: sqlite3.Connection, title: str) -> dict[str, Any]:
-    h = hashlib.sha256(_normalize_topic(title).encode("utf-8")).hexdigest()[:16]
-    row = conn.execute("SELECT story_id, title, status FROM stories WHERE topic_hash = ?", (h,)).fetchone()
-    if row:
-        return {"duplicate": True, "existing_story_id": row["story_id"], "existing_title": row["title"], "status": row["status"]}
-    return {"duplicate": False, "topic_hash": h}
+def get_character_network(conn: sqlite3.Connection) -> dict[str, Any]:
+    rows = conn.execute("SELECT story_id, characters_json, relationships_json FROM stories").fetchall()
+    appearances: dict[str, list[str]] = {}
+    edges: list[dict[str, str]] = []
+    for r in rows:
+        for ch in json.loads(r["characters_json"]):
+            appearances.setdefault(ch, []).append(r["story_id"])
+        for rel in json.loads(r["relationships_json"]):
+            edges.append({"story_id": r["story_id"], "relation": rel})
+    return {"character_count": len(appearances), "appearances": appearances, "relationships": edges}
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="PramaanKatha Story Intelligence CLI")
+    parser = argparse.ArgumentParser(description="PramaanKatha Story Intelligence CLI (V2)")
     parser.add_argument("--db", type=Path, default=DEFAULT_DB)
     sub = parser.add_subparsers(dest="cmd", required=True)
 
-    sub.add_parser("seed", help="Seed verified mythological stories")
+    sub.add_parser("seed", help="Seed verified mythological corpus")
 
     p_search = sub.add_parser("search", help="Search stories")
     p_search.add_argument("query", nargs="?", default="")
     p_search.add_argument("--tradition", default="")
     p_search.add_argument("--verified-only", action="store_true")
 
-    p_dup = sub.add_parser("check-duplicate", help="Check if a story title is already tracked")
+    p_dup = sub.add_parser("check-duplicate", help="Exact & semantic duplicate check")
     p_dup.add_argument("title")
 
     p_get = sub.add_parser("get", help="Get full story record with sources")
     p_get.add_argument("story_id")
+
+    sub.add_parser("network", help="Show character relationship network")
 
     args = parser.parse_args(argv)
     conn = init_db(args.db)
@@ -361,6 +336,8 @@ def main(argv: list[str] | None = None) -> int:
                 print(json.dumps({"error": f"Story not found: {args.story_id}"}))
                 return 1
             print(json.dumps(res[0], indent=2, ensure_ascii=False))
+        elif args.cmd == "network":
+            print(json.dumps(get_character_network(conn), indent=2, ensure_ascii=False))
     finally:
         conn.close()
     return 0

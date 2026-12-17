@@ -25,6 +25,7 @@ async function main() {
   const args = parseArgs(process.argv);
   const stagePath = path.resolve(args.stage);
   const outMp4 = path.resolve(args.out);
+  const episodeId = args.episode || '';
   const sceneIdx = Number(args['scene-idx'] ?? 0);
   const fps = Number(args.fps ?? 30);
   const frames = Number(args.frames ?? 240);
@@ -51,7 +52,7 @@ async function main() {
     const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
     const stageUrl = 'file://' + stagePath.replace(/\\/g, '/');
     await page.goto(stageUrl, { waitUntil: 'load' });
-    await page.waitForFunction(() => typeof window.renderSceneFrame === 'function');
+    await page.waitForFunction(() => typeof window.renderSceneFrame === 'function' || typeof window.renderEpisodeScene === 'function');
 
     const ffArgs = [
       '-y',
@@ -89,10 +90,14 @@ async function main() {
     for (let f = 0; f < frames; f++) {
       try {
         await page.evaluate(
-          ({ sIdx, frameIdx, frameRate }) => {
-            window.renderSceneFrame(sIdx, frameIdx, frameRate);
+          ({ epId, sIdx, frameIdx, frameRate }) => {
+            if (epId && typeof window.renderEpisodeScene === 'function') {
+              window.renderEpisodeScene(epId, sIdx, frameIdx, frameRate);
+            } else {
+              window.renderSceneFrame(sIdx, frameIdx, frameRate);
+            }
           },
-          { sIdx: sceneIdx, frameIdx: f, frameRate: fps }
+          { epId: episodeId, sIdx: sceneIdx, frameIdx: f, frameRate: fps }
         );
         const buf = await canvasEl.screenshot({ type: 'png' });
         if (!ff.stdin.write(buf)) {
@@ -115,6 +120,24 @@ async function main() {
     fs.renameSync(tmpMp4, outMp4);
     const elapsedS = (Date.now() - t0) / 1000;
     const mem = process.memoryUsage();
+    let treeRssMb = mem.rss / (1024 * 1024);
+    try {
+      if (process.platform === 'linux' && fs.existsSync('/proc')) {
+        let totalKb = 0;
+        for (const pidDir of fs.readdirSync('/proc')) {
+          if (!/^\d+$/.test(pidDir)) continue;
+          try {
+            const st = fs.readFileSync(`/proc/${pidDir}/status`, 'utf8');
+            const ppidM = st.match(/^PPid:\s+(\d+)/m);
+            const rssM = st.match(/^VmRSS:\s+(\d+)\s+kB/m);
+            if (rssM && (Number(pidDir) === process.pid || (ppidM && Number(ppidM[1]) === process.pid))) {
+              totalKb += Number(rssM[1]);
+            }
+          } catch {}
+        }
+        if (totalKb > 0) treeRssMb = totalKb / 1024;
+      }
+    } catch {}
     console.log(
       JSON.stringify({
         scene_idx: sceneIdx,
@@ -126,6 +149,7 @@ async function main() {
         render_fps: Number((frames / elapsedS).toFixed(2)),
         failed_frames: failedFrames,
         node_rss_mb: Number((mem.rss / (1024 * 1024)).toFixed(2)),
+        process_tree_rss_mb: Number(treeRssMb.toFixed(2)),
         js_heap_mb: Number((mem.heapUsed / (1024 * 1024)).toFixed(2)),
         code_only_passed: codeOnly.passed,
         out_mp4: outMp4,

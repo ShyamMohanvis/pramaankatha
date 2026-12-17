@@ -13,6 +13,7 @@ npm-debug.log*
 # Caches, temp, renders, outputs
 .cache/
 .pk-cache/
+.pk-checkpoints/
 .pk-workflow/
 renders/
 temp/

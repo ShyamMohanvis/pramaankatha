@@ -1,0 +1,24 @@
+{
+  "episode_id": "pk_jatayu_48s",
+  "story_id": "ramayana_jatayu_sacrifice",
+  "title": "Jatayu's Final Stand and Rama's Last Rites",
+  "source": "Valmiki Ramayana, Aranya Kanda, Sarga 50-51 & 67-68",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_s": 48.0,
+  "ambience": "ambience/sacred_forest_breeze.wav",
+  "sfx_events": [
+    {"rel_path": "wind/deep_leap_whoosh.wav", "start_s": 8.0, "volume": 0.45},
+    {"rel_path": "impacts/monumental_launch_thud.wav", "start_s": 24.2, "volume": 0.4}
+  ],
+  "cta_keyword": "KATHA",
+  "scenes": [
+    {"id": "s01", "start_s": 0.0, "duration_s": 8.0, "navarasa": "Karuna", "camera": "wide_forest_chariot", "narration": "दंडक वन के आकाश में एक करुण पुकार गूंजी।"},
+    {"id": "s02", "start_s": 8.0, "duration_s": 8.0, "navarasa": "Veera", "camera": "aerial_intercept", "narration": "वृद्ध जटायु ने रावण का पुष्पक विमान रोक लिया।"},
+    {"id": "s03", "start_s": 16.0, "duration_s": 8.0, "navarasa": "Veera", "camera": "medium_sky_duel", "narration": "अस्त्र नहीं थे, फिर भी धर्म के लिए पंख फैला दिए।"},
+    {"id": "s04", "start_s": 24.0, "duration_s": 8.0, "navarasa": "Bhayanaka", "camera": "storm_descent", "narration": "पंख कट गए, पर अंतिम सांस तक प्रतीक्षा की।"},
+    {"id": "s05", "start_s": 32.0, "duration_s": 8.0, "navarasa": "Karuna", "camera": "sacred_halo_embrace", "narration": "श्रीराम के हाथों में जटायु को पिता जैसा सम्मान मिला।"},
+    {"id": "s06", "start_s": 40.0, "duration_s": 8.0, "navarasa": "Karuna", "camera": "devotional_closing", "narration": "धर्म के लिए खड़े होने की यह कथा। कमेंट करें कथा।"}
+  ]
+}

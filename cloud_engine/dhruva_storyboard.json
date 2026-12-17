@@ -1,0 +1,23 @@
+{
+  "episode_id": "pk_dhruva_48s",
+  "story_id": "bhagavata_dhruva_tapasya",
+  "title": "Five-Year-Old Dhruva's Unshakeable Penance",
+  "source": "Srimad Bhagavata Purana, Skandha 4, Adhyaya 8-9",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_s": 48.0,
+  "ambience": "ambience/sacred_forest_breeze.wav",
+  "sfx_events": [
+    {"rel_path": "ambience/sacred_havan_fire.wav", "start_s": 24.0, "volume": 0.35}
+  ],
+  "cta_keyword": "KATHA",
+  "scenes": [
+    {"id": "s01", "start_s": 0.0, "duration_s": 8.0, "navarasa": "Karuna", "camera": "lonely_night_establishing", "narration": "पांच वर्ष के बालक ध्रुव को पिता की गोद से उतार दिया गया।"},
+    {"id": "s02", "start_s": 8.0, "duration_s": 8.0, "navarasa": "Karuna", "camera": "gentle_resolve", "narration": "माता सुनीति ने कहा, सबसे ऊंचा स्थान केवल हरि दे सकते हैं।"},
+    {"id": "s03", "start_s": 16.0, "duration_s": 8.0, "navarasa": "Shanta", "camera": "madhuvana_entry", "narration": "नारद मुनि से मंत्र लेकर ध्रुव मधुवन की ओर चल पड़े।"},
+    {"id": "s04", "start_s": 24.0, "duration_s": 8.0, "navarasa": "Shanta", "camera": "starlight_stillness", "narration": "गहन रात्रि और तारों के बीच अडिग तपस्या शुरू हुई।"},
+    {"id": "s05", "start_s": 32.0, "duration_s": 8.0, "navarasa": "Adbhuta", "camera": "mandala_darshan", "narration": "उस निश्चल भक्ति के आगे स्वयं श्रीहरि प्रकट हुए।"},
+    {"id": "s06", "start_s": 40.0, "duration_s": 8.0, "navarasa": "Adbhuta", "camera": "pole_star_beacon", "narration": "ध्रुव तारा आज भी अडिग संकल्प का प्रतीक है। कमेंट करें कथा।"}
+  ]
+}
