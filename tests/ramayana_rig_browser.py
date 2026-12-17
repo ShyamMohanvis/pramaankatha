@@ -14,8 +14,9 @@ const fs=require('node:fs'), path=require('node:path'), assert=require('node:ass
 const {pathToFileURL}=require('node:url'), {chromium}=require('playwright-core');
 (async()=>{
  const [stage,render]=process.argv.slice(1);
- const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',
-   args:['--disable-background-networking','--disable-component-update','--disable-accelerated-2d-canvas']});
+ const exePath = process.env.CHROME_PATH || (fs.existsSync('C:/Program Files/Google/Chrome/Application/chrome.exe') ? 'C:/Program Files/Google/Chrome/Application/chrome.exe' : undefined);
+ const browser=await chromium.launch({...(exePath ? {executablePath: exePath} : {}),
+   args:['--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--disable-component-update','--disable-accelerated-2d-canvas']});
  try {
   const context=await browser.newContext({offline:true,viewport:{width:1080,height:1920}});
   const page=await context.newPage();
