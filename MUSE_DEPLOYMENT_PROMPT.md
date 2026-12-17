@@ -35,13 +35,16 @@ You are operating the **PramaanKatha Cloud Animation Engine** inside a fresh Mus
    ```
    Record total wall-clock time, render-only time, average render FPS, cache hit/miss behavior, failed frames, QA verdict, output MP4 size, and `renders/muse_benchmark/qa/contact_sheet.jpg`.
 
-4. **Activate Skill Router & Creative Intelligence**
+4. **Activate Skill Router, Story, Motion, Voice & Trending Audio Intelligence (V2)**
    ```bash
-   ./pk route storytelling
+   ./pk route narration_audio
    ./pk route motion_design
    ./pk research --seed
    ./pk research --verified-only
    ./pk intel --status verified
+   python scripts/trending_audio.py seed
+   python scripts/trending_audio.py rank --navarasa Veera --story-type heroic
+   python scripts/voice_intelligence.py benchmark-pronunciation
    ```
 
 5. **Research & Produce One New Original Story**
