@@ -1,0 +1,44 @@
+{
+  "job_id": "pramaankatha-setup-20261217",
+  "repo": "ShyamMohanvis/pramaankatha",
+  "stage": "diagnostic_complete_creative_fail_checkpoint_write_pending",
+  "owner_approval": "2026-12-17T20:21 IST run/install/test/render diagnostic only, no main changes, no publishing",
+  "deployed_branch": "main",
+  "deployed_commit": "78510c4aa9123d324c281195e7f01b85222b773f",
+  "cinematic_v3": "branch does not exist; no approval evidence",
+  "completed": [
+    "install venv+npm",
+    "preflight ok with CHROME_PATH headless shell",
+    "pytest 51p/21f/2e +1 collection error",
+    "tsc pass",
+    "animation lock 143 verified",
+    "benchmark conc1 162.5s conc2 122.5s cache 2.28s selective 83.5s",
+    "voice test failed SSL, trending access unavailable",
+    "12s diagnostic preview + contact sheet",
+    "creative QA automatic fail 24/100"
+  ],
+  "pending": [
+    "GitHub checkpoint branch write via connector approval",
+    "cinematic creative rebuild (v3)",
+    "Hindi narration path",
+    "Python3.13/distribution fixes upstream",
+    "repo visibility confirmation"
+  ],
+  "output_hashes_sha256": {
+    "AUDIO_VOICE_REPORT.md": "614e4b5e61f95fe8bb065feb8fdd3141b0b0f084c03d889ae9dd777c3de88dbc",
+    "BENCHMARK.md": "fc6311d3cf50e1a8b78af5816f6d561c82f0b47375ce7be6cfca72ca908b67b6",
+    "CREATIVE_QA.md": "76637c92e2ec40a34a5d6a1ff8b8c16fc9c7c36106d66f78251f724c9756d6a7",
+    "ENVIRONMENT_REPORT.md": "6c083cd923b9c235507b968844d9eeded73e97451630d992b8ea3a7aeb2816ea",
+    "SETUP_REPORT.md": "9ef46a597e3ac7ecca5b7a37efc12836435966255d804312e1ceeaff1511cc7d",
+    "TEST_RESULTS.md": "b6e50235226de8520244dc7d567ed29ce992b619dd378454d97799fa51a7c7cc",
+    "hanuman_diagnostic_12s_preview.mp4": "d114008f067f2bf5d79ad7c4713f4b37077b277e420dc019d531d2a0e4952b65",
+    "hanuman_diagnostic_contact_sheet.png": "2568c705a4e1adcf743ef5be0497a642a7d9df1636c892029f018081847a4244"
+  },
+  "errors": [
+    "ntpath.isreserved Python3.12",
+    "distribution module missing",
+    "edge-tts SSL blocked",
+    "Chromium sandbox unavailable in VM; engine --no-sandbox documented"
+  ],
+  "recovery": "Resume from ~/workspace/pramaankatha/repo with CHROME_PATH=$PWD/.cache/ms-playwright/chromium_headless_shell-1259/chrome-headless-shell-linux64/chrome-headless-shell; scene cache in repo/.pk-cache/scenes; diagnostic storyboard ~/workspace/pramaankatha/diagnostic/hanuman_diagnostic_12s.json; reports in goal files/."
+}
