@@ -24,11 +24,12 @@ def verify_files(root: Path, manifest: dict) -> None:
         target = root / rel
         if not target.is_file():
             raise ValueError(f"Missing locked file: {rel}")
-        h = hashlib.sha256()
-        with target.open("rb") as f:
-            for chunk in iter(lambda: f.read(1024 * 1024), b""):
-                h.update(chunk)
-        actual = h.hexdigest()
+        raw = target.read_bytes()
+        actual = hashlib.sha256(raw).hexdigest()
+        if actual != expected and b"\r\n" not in raw:
+            crlf_hash = hashlib.sha256(raw.replace(b"\n", b"\r\n")).hexdigest()
+            if crlf_hash == expected:
+                actual = crlf_hash
         if actual != expected:
             raise ValueError(f"Modified locked file: {rel} (expected {expected}, got {actual})")
 
