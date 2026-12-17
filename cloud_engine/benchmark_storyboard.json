@@ -1,0 +1,74 @@
+{
+  "episode_id": "pk_benchmark_hanuman_jambavan_48s",
+  "story_id": "ramayana_hanuman_jambavan_kishkindha",
+  "title": "Jambavan Awakens Hanuman's Forgotten Strength",
+  "source": "Valmiki Ramayana, Kishkindha Kanda, Sarga 66-67",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_s": 48.0,
+  "ambience": "wind/coastal_ocean_wind.wav",
+  "cta_keyword": "KATHA",
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Silence on Mahendragiri Shore",
+      "start_s": 0.0,
+      "duration_s": 8.0,
+      "camera": "wide_establishing_slow_push",
+      "mood": "contemplative",
+      "narration": "जब सौ योजन का समुद्र सामने था, तब सबसे शक्तिशाली योद्धा भी मौन बैठा था।",
+      "caption": "सौ योजन का समुद्र... और एक मौन योद्धा।"
+    },
+    {
+      "id": "s02",
+      "title": "Jambavan Approaches with Counsel",
+      "start_s": 8.0,
+      "duration_s": 8.0,
+      "camera": "pan_right_to_center",
+      "mood": "wise_counsel",
+      "narration": "तभी वयोवृद्ध जाम्बवान पास आए, और उन्होंने पूछा — हे महावीर, तुम क्यों चुप हो?",
+      "caption": "जाम्बवान बोले — हे महावीर, तुम क्यों चुप हो?"
+    },
+    {
+      "id": "s03",
+      "title": "Memory of the Childhood Leap",
+      "start_s": 16.0,
+      "duration_s": 8.0,
+      "camera": "closeup_push_in",
+      "mood": "nostalgic_awe",
+      "narration": "तुम वही हो जिसने बचपन में सूर्य को फल समझकर आकाश में छलांग लगा दी थी।",
+      "caption": "तुमने ही बचपन में सूर्य की ओर छलांग लगाई थी।"
+    },
+    {
+      "id": "s04",
+      "title": "The Forgotten Curse Breaks",
+      "start_s": 24.0,
+      "duration_s": 8.0,
+      "camera": "tight_emotional_hold",
+      "mood": "awakening",
+      "narration": "ऋषियों का शाप केवल तुम्हारी स्मृति पर था, तुम्हारी शक्ति कभी कम नहीं हुई थी।",
+      "caption": "शक्ति कभी कम नहीं हुई — बस स्मृति सोई थी।"
+    },
+    {
+      "id": "s05",
+      "title": "Hanuman Rises in Golden Aura",
+      "start_s": 32.0,
+      "duration_s": 8.0,
+      "camera": "low_angle_heroic_reveal",
+      "mood": "triumphant",
+      "narration": "जैसे ही पवनपुत्र को अपना सत्य याद आया, महेंद्र पर्वत भी गूंज उठा।",
+      "caption": "अपना सत्य याद आते ही पवनपुत्र जाग उठे।"
+    },
+    {
+      "id": "s06",
+      "title": "Ready for the Monumental Leap",
+      "start_s": 40.0,
+      "duration_s": 8.0,
+      "camera": "silhouette_horizon_pullback",
+      "mood": "devotional_climax",
+      "narration": "हमारी शक्ति भी भीतर ही सोई होती है — बस एक सच्चे मार्गदर्शक की जरूरत होती है। कमेंट करें कथा।",
+      "caption": "भीतर की शक्ति जगाने के लिए कमेंट करें: KATHA"
+    }
+  ]
+}
