@@ -1,0 +1,46 @@
+{
+  "brand_id": "PK",
+  "idea_id": null,
+  "research_run_key": null,
+  "snapshot_fetched_at": null,
+  "approval_reference": null,
+  "story_sources": [],
+  "source_and_rights_verified": false,
+  "learning": {
+    "comparison_window_hours": null,
+    "sample_size": 0,
+    "measured_observations": [],
+    "hypotheses": [],
+    "changes": [],
+    "limitations": []
+  },
+  "script": {
+    "title": "",
+    "voiceover": "",
+    "actual_duration_seconds": null,
+    "cta": null
+  },
+  "duration_decision": {
+    "planned_seconds": null,
+    "minimum_payoff_seconds": null,
+    "rationale": "",
+    "comparable_evidence": [],
+    "destination_requirements": [],
+    "experimental": null
+  },
+  "scenes": [],
+  "existing_renderer_command": null,
+  "qa": {
+    "status": "NOT RUN",
+    "render_path": null,
+    "sha256": null,
+    "checks": []
+  },
+  "studio_intake": {
+    "status": "NOT RUN",
+    "draft_id": null,
+    "sha256": null,
+    "readback_verified": false
+  },
+  "publication": "NOT PUBLISHED"
+}

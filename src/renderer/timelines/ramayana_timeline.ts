@@ -1,0 +1,100 @@
+/**
+ * ramayana_timeline.ts - Authoritative 6-Scene Production Timeline for Ramayana
+ *
+ * Implements frame-accurate scene bounds mapped to the approved ElevenLabs Hindi narration.
+ * Frame range: 0 to 919 (30.64 seconds @ 30 FPS).
+ */
+
+import { ProductionTimeline } from '../scene_registry';
+
+export const RAMAYANA_TIMELINE: ProductionTimeline = {
+  episodeId: 'daily01_ramayana_hanuman',
+  fps: 30.0,
+  totalFrames: 919,
+  scenes: [
+    {
+      sceneId: 'scene_01_ocean_challenge',
+      storyBeatId: 'beat_01',
+      startFrame: 0,
+      endFrame: 96,
+      rendererId: 'ramayana_ocean_challenge',
+      cameraPreset: 'WIDE_PANORAMIC_SURF',
+      environmentId: 'kishkindha_seashore_wide',
+      characterIds: ['vanara_warriors', 'hanuman'],
+      narrationText: 'प्राचीन समुद्र-तट पर सभी वीर सोच में थे।',
+      transition: { type: 'cut' },
+    },
+    {
+      sceneId: 'scene_02_vanara_uncertainty',
+      storyBeatId: 'beat_02',
+      startFrame: 96,
+      endFrame: 182,
+      rendererId: 'ramayana_vanara_uncertainty',
+      cameraPreset: 'MID_COUNCIL_CLIFF',
+      environmentId: 'kishkindha_cliffside_council',
+      characterIds: ['angada', 'vanara_commanders'],
+      narrationText: 'लंका तक इतनी विशाल छलाँग कौन लगाएगा?',
+      transition: { type: 'crossfade', durationFrames: 6 },
+    },
+    {
+      sceneId: 'scene_03_hanuman_silence',
+      storyBeatId: 'beat_03',
+      startFrame: 182,
+      endFrame: 245,
+      rendererId: 'ramayana_hanuman_silence',
+      cameraPreset: 'INTIMATE_CLOSEUP',
+      environmentId: 'ancient_sandstone_boulder',
+      characterIds: ['hanuman'],
+      narrationText: 'हनुमान जी शांत बैठे थे।',
+      transition: { type: 'cut' },
+    },
+    {
+      sceneId: 'scene_04_jambavan_reminder',
+      storyBeatId: 'beat_04',
+      startFrame: 245,
+      endFrame: 444,
+      rendererId: 'ramayana_jambavan_reminder',
+      cameraPreset: 'TWO_SHOT_DYNAMIC',
+      environmentId: 'kishkindha_seashore_two_shot',
+      characterIds: ['jambavan', 'hanuman'],
+      narrationText: 'तभी वृद्ध जाम्बवान आगे आए। उन्होंने हनुमान को उनकी अद्भुत शक्ति और साहस याद दिलाया।',
+      transition: { type: 'cut' },
+    },
+    {
+      sceneId: 'scene_05_hanuman_awakening',
+      storyBeatId: 'beat_05',
+      startFrame: 444,
+      endFrame: 718,
+      rendererId: 'ramayana_hanuman_awakening',
+      cameraPreset: 'LOW_ANGLE_HEROIC',
+      environmentId: 'kishkindha_seashore_flaring',
+      characterIds: ['hanuman', 'jambavan'],
+      narrationText: 'बात सुनते ही हनुमान का आत्मविश्वास जाग उठा। वे उठे, सामने फैले समुद्र को देखा और विशाल छलाँग की तैयारी करने लगे।',
+      transition: { type: 'cut' },
+    },
+    {
+      sceneId: 'scene_06_ocean_leap',
+      storyBeatId: 'beat_06',
+      startFrame: 718,
+      endFrame: 919,
+      rendererId: 'ramayana_ocean_leap',
+      cameraPreset: 'AIRBORNE_TRACKING_AERIAL',
+      environmentId: 'high_altitude_sky_ocean_below',
+      characterIds: ['hanuman_airborne'],
+      narrationText: 'कभी-कभी शक्ति बाहर से नहीं आती। कोई हमें बस याद दिलाता है कि वह हमारे भीतर पहले से है।',
+      transition: { type: 'crossfade', durationFrames: 8 },
+    },
+  ],
+  subtitles: [
+    { id: 'sub_01', start_sec: 0.0, end_sec: 3.2, text: 'प्राचीन समुद्र-तट पर सभी वीर सोच में थे।' },
+    { id: 'sub_02', start_sec: 3.2, end_sec: 6.08, text: 'लंका तक इतनी विशाल छलाँग कौन लगाएगा?' },
+    { id: 'sub_03', start_sec: 6.08, end_sec: 8.16, text: 'हनुमान जी शांत बैठे थे।' },
+    { id: 'sub_04a', start_sec: 8.16, end_sec: 11.2, text: 'तभी वृद्ध जाम्बवान आगे आए।' },
+    { id: 'sub_04b', start_sec: 11.2, end_sec: 14.8, text: 'उन्होंने हनुमान को उनकी अद्भुत शक्ति और साहस याद दिलाया।' },
+    { id: 'sub_05a', start_sec: 14.8, end_sec: 18.8, text: 'बात सुनते ही हनुमान का आत्मविश्वास जाग उठा।' },
+    { id: 'sub_05b1', start_sec: 18.8, end_sec: 21.3, text: 'वे उठे, सामने फैले समुद्र को देखा' },
+    { id: 'sub_05b2', start_sec: 21.3, end_sec: 23.92, text: 'और विशाल छलाँग की तैयारी करने लगे।' },
+    { id: 'sub_06a', start_sec: 23.92, end_sec: 27.2, text: 'कभी-कभी शक्ति बाहर से नहीं आती।' },
+    { id: 'sub_06b', start_sec: 27.2, end_sec: 30.64, text: 'कोई हमें बस याद दिलाता है कि वह हमारे भीतर पहले से है।' },
+  ],
+};

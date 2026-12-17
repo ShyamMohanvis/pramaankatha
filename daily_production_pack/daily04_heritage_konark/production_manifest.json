@@ -1,0 +1,178 @@
+{
+  "production_id": "daily04_heritage_konark",
+  "category": "HINDU_HERITAGE_HISTORY",
+  "title": "कोणार्क सूर्य मंदिर: पत्थर का अद्भुत रथ",
+  "opening_hook": "क्या आपने ऐसा मंदिर देखा है जिसे पत्थरों का रथ बनाया गया?",
+  "source": {
+    "citation": "UNESCO World Heritage Centre, Konark Sun Temple; Government of India Ministry of Culture",
+    "urls": [
+      "https://whc.unesco.org/en/list/246",
+      "https://culture.gov.in/sun-temple-konarak"
+    ],
+    "fidelity_note": "Historically built in 13th century under Eastern Ganga king Narasimhadeva I. 24 decorated wheels. UNESCO page describes six extant horses while some sources describe original seven; do not insist on number. Do not present unverified magnetic floating idol or sundial exact-time claims as historical facts."
+  },
+  "narration": {
+    "language": "hi-IN",
+    "text": "ओडिशा के कोणार्क में एक ऐसा मंदिर है, जिसकी कल्पना सूर्य देव के विशाल रथ के रूप में की गई थी। तेरहवीं शताब्दी में राजा नरसिंहदेव प्रथम के शासनकाल में इसका निर्माण हुआ। मंदिर के चौबीस अलंकृत पत्थर के पहिए आज भी अपनी अद्भुत नक्काशी के लिए प्रसिद्ध हैं। सोचिए, इतने बड़े पत्थरों पर कितनी बारीकी से आकृतियाँ बनाई गई होंगी! यह केवल पूजा का स्थान नहीं, उस युग की शिल्पकला और स्थापत्य का असाधारण प्रमाण है। कोणार्क हमें बताता है कि भारतीय विरासत की कहानियाँ पत्थरों पर भी लिखी गई हैं।",
+    "word_count_approx": 92,
+    "expected_duration_sec_at_135_wpm": 40.9,
+    "narration_style": "warm dramatic Indian male Hindi; devout respectful; crisp pronunciation",
+    "audio_is_authoritative": true
+  },
+  "characters": [
+    {
+      "id": "narrative_historian",
+      "design": "optional human guide in simple traditional artisan attire, not a deity; keep visual focus on architecture",
+      "actions": [
+        "walk",
+        "gesture",
+        "observe"
+      ]
+    },
+    {
+      "id": "stone_sculptor",
+      "design": "historical artisan representation in period-appropriate simple clothes; illustrative reconstruction, not identified historical person",
+      "actions": [
+        "chisel",
+        "step_back",
+        "examine"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "04_01",
+      "beat": "पत्थर का रथ",
+      "narration_exact_span": "ओडिशा के कोणार्क में एक ऐसा मंदिर है, जिसकी कल्पना सूर्य देव के विशाल रथ के रूप में की गई थी।",
+      "environment_and_visual": "Code-illustrated Konark Sun Temple silhouette; sunrise from Bay of Bengal side; no invented original intact condition presented as current",
+      "code_animation_actions": "Light moves across carved surfaces; camera orbit parallax across stone elements; layer reveals chariot imagery",
+      "camera_and_framing": "Wide hero reveal toward architectural detail",
+      "sound_design": "Coastal wind + soft strings",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "04_02",
+      "beat": "निर्माण का युग",
+      "narration_exact_span": "तेरहवीं शताब्दी में राजा नरसिंहदेव प्रथम के शासनकाल में इसका निर्माण हुआ।",
+      "environment_and_visual": "Time transition to historical artisan reconstruction, stylized to signal reenactment",
+      "code_animation_actions": "Stone mason chips and brushes stone, dust reacts to tool impact, other workers carry detail blocks",
+      "camera_and_framing": "Cut to hands and chisel with readable motion",
+      "sound_design": "Chisel taps",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "04_03",
+      "beat": "चौबीस पहिए",
+      "narration_exact_span": "मंदिर के चौबीस अलंकृत पत्थर के पहिए आज भी अपनी अद्भुत नक्काशी के लिए प्रसिद्ध हैं।",
+      "environment_and_visual": "Close-up of monumental carved wheel with spokes and floral patterns; 24-wheel diagram as informative overlay",
+      "code_animation_actions": "Fine shading moves with sunrise, rim relief and shadow parallax; wheel itself remains stationary (stone)",
+      "camera_and_framing": "Extreme close-up then side architectural composition",
+      "sound_design": "Music builds",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "04_04",
+      "beat": "शिल्प की बारीकी",
+      "narration_exact_span": "सोचिए, इतने बड़े पत्थरों पर कितनी बारीकी से आकृतियाँ बनाई गई होंगी!",
+      "environment_and_visual": "Close view of sculpture, geometric motifs, figurative carving handled respectfully",
+      "code_animation_actions": "Artisan traces carving with fingers; tiny dust particles; shadows move with camera",
+      "camera_and_framing": "Macro craftsmanship insert",
+      "sound_design": "Soft craft ambience",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "04_05",
+      "beat": "वास्तुकला का प्रमाण",
+      "narration_exact_span": "यह केवल पूजा का स्थान नहीं, उस युग की शिल्पकला और स्थापत्य का असाधारण प्रमाण है।",
+      "environment_and_visual": "Architectural elevation/depth view, temple plinth with wheels",
+      "code_animation_actions": "Measured labeled graphic callouts drawn in code; camera rises, reveal structural sections without pretending restored ruin is current",
+      "camera_and_framing": "Architectural wide with optional grounded labels",
+      "sound_design": "Resolving warm melody",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "04_06",
+      "beat": "धरोहर का अर्थ",
+      "narration_exact_span": "कोणार्क हमें बताता है कि भारतीय विरासत की कहानियाँ पत्थरों पर भी लिखी गई हैं।",
+      "environment_and_visual": "Present-day ruin condition clearly distinguished from historically imagined full structure; architectural details remain recognizable",
+      "code_animation_actions": "Sunlit carving gets atmospheric dust, camera settles on monumental wheel; guide step away",
+      "camera_and_framing": "Push to wheel then quiet ending",
+      "sound_design": "Concluding temple bell, no claims of original soundtrack",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    }
+  ],
+  "social": {
+    "short_title": "कोणार्क का सूर्य मंदिर: 24 पहियों वाला पत्थर का रथ!",
+    "caption": "13वीं शताब्दी में बना कोणार्क सूर्य मंदिर सूर्य देव के रथ की कल्पना पर आधारित स्थापत्य अद्भुत उदाहरण है। स्रोत: UNESCO World Heritage Centre और भारत सरकार का संस्कृति मंत्रालय।",
+    "hashtags": [
+      "#Konark",
+      "#SunTemple",
+      "#OdishaHeritage",
+      "#IndianHistory",
+      "#PramaanKatha"
+    ]
+  },
+  "common": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "target_duration_sec": 42,
+      "duration_policy": "final based on approved audio; no artificial forcing"
+    },
+    "pipeline": {
+      "root": "D:\\Video maker\\reel",
+      "visual_renderer": "existing TypeScript Canvas 2D character illustration engine",
+      "orchestration": "Python",
+      "final_encode": "FFmpeg",
+      "audio_provider": "ElevenLabs",
+      "voice": "Hindi-capable male voice ID configured via environment",
+      "script_to_timeline": "audio first; align and compute all frames",
+      "image_policy": "no JPG/PNG/WebP scene assets, no image slideshows, no Blender",
+      "approvals": {
+        "auto_publish": false,
+        "publish_approved": false,
+        "voice_approved": false,
+        "creative_approval": "PENDING_USER_REVIEW"
+      }
+    },
+    "qc": [
+      "scriptural or historical source notes and adaptation clearly distinguished",
+      "no runtime bitmap artwork, static slideshows, or camera-only motion",
+      "all scenes have character/object animation that matches spoken narrative",
+      "same character proportions/costume across shots",
+      "correct physically readable hand/prop contact",
+      "audio/subtitle sync measured from final ElevenLabs audio",
+      "Hindi Devanagari glyph-tested safe caption area",
+      "30 fps integer frame timing, full metadata, Rec.709",
+      "48 kHz stereo final mix, -15.5 ±0.5 LUFS, true peak <= -1.5 dBTP",
+      "cut boundary and key interaction frame review",
+      "verify actual rendered MP4 and human creative approval",
+      "publish only with separately explicit authorization"
+    ]
+  }
+}

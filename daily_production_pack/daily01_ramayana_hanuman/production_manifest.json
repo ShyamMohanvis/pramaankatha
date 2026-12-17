@@ -1,0 +1,190 @@
+{
+  "production_id": "daily01_ramayana_hanuman",
+  "category": "RAMAYANA",
+  "title": "जब जाम्बवान ने हनुमान जी को उनकी शक्ति याद दिलाई",
+  "opening_hook": "हनुमान जी समुद्र पार करने से पहले चुप क्यों थे?",
+  "source": {
+    "citation": "Vālmīki Rāmāyaṇa, Kiṣkindhā Kāṇḍa, Sarga 66 (with Sarga 67 for preparation to leap)",
+    "urls": [
+      "https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindha_66_prose.htm",
+      "https://vedapath.app/en/ramayana/kishkindha-kanda/66"
+    ],
+    "fidelity_note": "Hanuman is encouraged by Jambavan; do not claim a specific magical curse as a definite verse-66 fact unless independently established from chosen recension. Show preparations for leap, not return from Lanka."
+  },
+  "narration": {
+    "language": "hi-IN",
+    "text": "प्राचीन समुद्र-तट पर सभी वीर सोच में थे। लंका तक इतनी विशाल छलाँग कौन लगाएगा? हनुमान जी शांत बैठे थे। तभी वृद्ध जाम्बवान आगे आए। उन्होंने हनुमान को उनकी अद्भुत शक्ति और साहस याद दिलाया। बात सुनते ही हनुमान का आत्मविश्वास जाग उठा। वे उठे, सामने फैले समुद्र को देखा और विशाल छलाँग की तैयारी करने लगे। कभी-कभी शक्ति बाहर से नहीं आती। कोई हमें बस याद दिलाता है कि वह हमारे भीतर पहले से है।",
+    "word_count_approx": 76,
+    "expected_duration_sec_at_135_wpm": 33.8,
+    "narration_style": "warm dramatic Indian male Hindi; devout respectful; crisp pronunciation",
+    "audio_is_authoritative": true
+  },
+  "characters": [
+    {
+      "id": "hanuman",
+      "design": "adult heroic vanara, expressive monkeylike face, natural athletic torso, saffron cloth, tail with independent articulation, respectful iconography, avoid cartoon-human face; code-drawn full rig",
+      "actions": [
+        "listening",
+        "rising",
+        "look_ocean",
+        "determined",
+        "power_stance",
+        "launch"
+      ]
+    },
+    {
+      "id": "jambavan",
+      "design": "elder wise bear-king, dignified face, natural dark fur and shoulder cloth, cane optional only if consistent",
+      "actions": [
+        "address",
+        "point_to_sea",
+        "reassuring_hand",
+        "smile"
+      ]
+    },
+    {
+      "id": "angada",
+      "design": "young vanara prince in secondary group, maintained across shots",
+      "actions": [
+        "concerned",
+        "hopeful"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "01_01",
+      "beat": "समुद्र का संकट",
+      "narration_exact_span": "प्राचीन समुद्र-तट पर सभी वीर सोच में थे।",
+      "environment_and_visual": "Rocky Indian seashore; ocean immense, vanara group anxious; sunset haze",
+      "code_animation_actions": "Waves physically oscillate; 3 background vanaras exchange worried glances; Angada studies horizon",
+      "camera_and_framing": "Ultra-wide establishing then hold hero negative space",
+      "sound_design": "Ocean wind and low percussion",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "01_02",
+      "beat": "कौन पार करेगा?",
+      "narration_exact_span": "लंका तक इतनी विशाल छलाँग कौन लगाएगा?",
+      "environment_and_visual": "Unreachable ocean distance and wavering group silhouettes",
+      "code_animation_actions": "Angada steps to cliff edge; hand shields eyes; others gesture uncertainty",
+      "camera_and_framing": "Foreground group medium shot / horizon reveal",
+      "sound_design": "Short suspense beat",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "01_03",
+      "beat": "शांत हनुमान",
+      "narration_exact_span": "हनुमान जी शांत बैठे थे।",
+      "environment_and_visual": "Hanuman sitting beside carved rock, contemplative expression",
+      "code_animation_actions": "Breathing, eyelids lower, tail curls, eyes look to water",
+      "camera_and_framing": "Medium close-up and calm hold",
+      "sound_design": "Ambient surf quieter",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "01_04",
+      "beat": "जाम्बवान का स्मरण",
+      "narration_exact_span": "तभी वृद्ध जाम्बवान आगे आए। उन्होंने हनुमान को उनकी अद्भुत शक्ति और साहस याद दिलाया।",
+      "environment_and_visual": "Jambavan comes forward, faces Hanuman at equal eye line",
+      "code_animation_actions": "Jambavan takes measured steps; open hand gesture; Hanuman eyes lift; shoulders straighten",
+      "camera_and_framing": "Alternating medium two-shot and face close-up",
+      "sound_design": "Warm motivational flute cue",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "01_05",
+      "beat": "शक्ति का जागरण",
+      "narration_exact_span": "बात सुनते ही हनुमान का आत्मविश्वास जाग उठा। वे उठे, सामने फैले समुद्र को देखा और विशाल छलाँग की तैयारी करने लगे।",
+      "environment_and_visual": "Hanuman at cliff edge against endless water",
+      "code_animation_actions": "Grounded stand with hand push; planted feet; tail swings; arms open; torso stretches; prepares leap, no full landing needed",
+      "camera_and_framing": "Low-angle heroic shot and slow push; last-frame anticipation",
+      "sound_design": "Rising drums + wind",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "01_06",
+      "beat": "अर्थ और अंत",
+      "narration_exact_span": "कभी-कभी शक्ति बाहर से नहीं आती। कोई हमें बस याद दिलाता है कि वह हमारे भीतर पहले से है।",
+      "environment_and_visual": "Hanuman dynamic silhouette at clifftop; no static slide",
+      "code_animation_actions": "Feet push off rock in final beat; dust travels; camera follows beginning of leap; close on sky",
+      "camera_and_framing": "Controlled dynamic wide, end with title in safe band",
+      "sound_design": "Uplifting resolution",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    }
+  ],
+  "social": {
+    "short_title": "हनुमान जी को अपनी शक्ति किसने याद दिलाई? | रामायण",
+    "caption": "जब पूरी वानर सेना समुद्र के सामने रुकी थी, जाम्बवान के शब्दों ने हनुमान जी का आत्मविश्वास जगाया। स्रोत: वाल्मीकि रामायण, किष्किन्धाकाण्ड, सर्ग 66।",
+    "hashtags": [
+      "#Ramayan",
+      "#Hanuman",
+      "#Jambavan",
+      "#HindiStory",
+      "#PramaanKatha"
+    ]
+  },
+  "common": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "target_duration_sec": 42,
+      "duration_policy": "final based on approved audio; no artificial forcing"
+    },
+    "pipeline": {
+      "root": "D:\\Video maker\\reel",
+      "visual_renderer": "existing TypeScript Canvas 2D character illustration engine",
+      "orchestration": "Python",
+      "final_encode": "FFmpeg",
+      "audio_provider": "ElevenLabs",
+      "voice": "Hindi-capable male voice ID configured via environment",
+      "script_to_timeline": "audio first; align and compute all frames",
+      "image_policy": "no JPG/PNG/WebP scene assets, no image slideshows, no Blender",
+      "approvals": {
+        "auto_publish": false,
+        "publish_approved": false,
+        "voice_approved": false,
+        "creative_approval": "PENDING_USER_REVIEW"
+      }
+    },
+    "qc": [
+      "scriptural or historical source notes and adaptation clearly distinguished",
+      "no runtime bitmap artwork, static slideshows, or camera-only motion",
+      "all scenes have character/object animation that matches spoken narrative",
+      "same character proportions/costume across shots",
+      "correct physically readable hand/prop contact",
+      "audio/subtitle sync measured from final ElevenLabs audio",
+      "Hindi Devanagari glyph-tested safe caption area",
+      "30 fps integer frame timing, full metadata, Rec.709",
+      "48 kHz stereo final mix, -15.5 ±0.5 LUFS, true peak <= -1.5 dBTP",
+      "cut boundary and key interaction frame review",
+      "verify actual rendered MP4 and human creative approval",
+      "publish only with separately explicit authorization"
+    ]
+  }
+}

@@ -1,0 +1,776 @@
+{
+  "version": "1.0",
+  "categories": {
+    "wind": [
+      "coastal_ocean_wind",
+      "storm_wind_gust",
+      "deep_leap_whoosh"
+    ],
+    "ambience": [
+      "sacred_forest_breeze",
+      "sacred_havan_fire"
+    ],
+    "water": [
+      "ocean_wave_surge",
+      "quiet_lake_lap",
+      "bowl_water_ripple",
+      "water_slosh_soft",
+      "gentle_water_sip"
+    ],
+    "footsteps": [
+      "rock_sand_footstep",
+      "heavy_stone_step",
+      "forest_leaf_step"
+    ],
+    "impacts": [
+      "wood_staff_tap",
+      "clay_bowl_tap",
+      "clay_bowl_lift",
+      "clay_bowl_place",
+      "salt_drop_water",
+      "rock_press_crouch",
+      "monumental_launch_thud"
+    ],
+    "fabric": [
+      "silk_sash_flutter",
+      "heavy_cotton_robe",
+      "fine_silk_sway"
+    ],
+    "stone": [
+      "stone_chisel_strike",
+      "stone_chisel_strike_light",
+      "steel_chisel_tap",
+      "stone_surface_rub"
+    ],
+    "transitions": [
+      "divine_tejas_swell",
+      "celestial_shimmer",
+      "divine_dharma_triumph",
+      "vedic_tanpura_drone",
+      "temple_gong_sunrise"
+    ]
+  },
+  "assets": {
+    "coastal_ocean_wind": {
+      "asset_id": "coastal_ocean_wind",
+      "category": "wind",
+      "filename": "coastal_ocean_wind.wav",
+      "relative_path": "library\\wind\\coastal_ocean_wind.wav",
+      "sha256": "44fd68561b7f7c31153aa404a08d42ca9276e10ab088a6804f791aa6ba89995d",
+      "description": "Continuous coastal ocean wind and shore breeze",
+      "tags": [
+        "wind",
+        "ocean",
+        "breeze",
+        "ambient"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -16.0,
+      "technical": {
+        "duration_sec": 4.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "storm_wind_gust": {
+      "asset_id": "storm_wind_gust",
+      "category": "wind",
+      "filename": "storm_wind_gust.wav",
+      "relative_path": "library\\wind\\storm_wind_gust.wav",
+      "sha256": "e2727fb88dc4f3685ec85ff02a8bb151de5c5dd8d570bdc9e0730a4c98718a4d",
+      "description": "Strong gust of wind whipping past",
+      "tags": [
+        "wind",
+        "gust",
+        "whoosh",
+        "storm"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -15.0,
+      "technical": {
+        "duration_sec": 4.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "deep_leap_whoosh": {
+      "asset_id": "deep_leap_whoosh",
+      "category": "wind",
+      "filename": "deep_leap_whoosh.wav",
+      "relative_path": "library\\wind\\deep_leap_whoosh.wav",
+      "sha256": "c64f03da6d2980fee4d69210c13fa1cfb4d17aa88e6b67593672e661feac479e",
+      "description": "Deep resonant athletic launch whoosh",
+      "tags": [
+        "whoosh",
+        "leap",
+        "air",
+        "launch"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -12.0,
+      "technical": {
+        "duration_sec": 1.2,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "sacred_forest_breeze": {
+      "asset_id": "sacred_forest_breeze",
+      "category": "ambience",
+      "filename": "sacred_forest_breeze.wav",
+      "relative_path": "library\\ambience\\sacred_forest_breeze.wav",
+      "sha256": "cc72055c0f95fa6a43611a4117d69102e5e9cd6dee11bfad47a0a4ee61b38935",
+      "description": "Peaceful ancient forest ambience with subtle breeze and distant birds",
+      "tags": [
+        "ambience",
+        "forest",
+        "nature",
+        "quiet"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -20.0,
+      "technical": {
+        "duration_sec": 4.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "sacred_havan_fire": {
+      "asset_id": "sacred_havan_fire",
+      "category": "ambience",
+      "filename": "sacred_havan_fire.wav",
+      "relative_path": "library\\ambience\\sacred_havan_fire.wav",
+      "sha256": "59009a903f179e346da86200e1e755d66a2444d9d852faa4c7cfde26e64e2047",
+      "description": "Gentle sacred havan fire wood crackle",
+      "tags": [
+        "fire",
+        "havan",
+        "crackle",
+        "ashram"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -20.0,
+      "technical": {
+        "duration_sec": 4.2,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "ocean_wave_surge": {
+      "asset_id": "ocean_wave_surge",
+      "category": "water",
+      "filename": "ocean_wave_surge.wav",
+      "relative_path": "library\\water\\ocean_wave_surge.wav",
+      "sha256": "85e200ee594475158df781cd26f5c2315b655211de75fc1787a33dc9e204f20b",
+      "description": "Ocean wave surging and breaking against coastal rock",
+      "tags": [
+        "water",
+        "wave",
+        "ocean",
+        "surf"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -14.0,
+      "technical": {
+        "duration_sec": 3.5,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "quiet_lake_lap": {
+      "asset_id": "quiet_lake_lap",
+      "category": "water",
+      "filename": "quiet_lake_lap.wav",
+      "relative_path": "library\\water\\quiet_lake_lap.wav",
+      "sha256": "f9ddff017d286e2b42bcee0a2e9967bc4965afcec404c9e538e3baf6307402ea",
+      "description": "Quiet lake water lapping gently against shore reeds",
+      "tags": [
+        "water",
+        "lake",
+        "lap",
+        "gentle"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -21.0,
+      "technical": {
+        "duration_sec": 3.0,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "bowl_water_ripple": {
+      "asset_id": "bowl_water_ripple",
+      "category": "water",
+      "filename": "bowl_water_ripple.wav",
+      "relative_path": "library\\water\\bowl_water_ripple.wav",
+      "sha256": "4deb61e3e6f88f21ef7405636939dde2f0f3e9657c078284a2e13d08ea27464e",
+      "description": "Water ripple and gentle splash in a clay bowl",
+      "tags": [
+        "water",
+        "bowl",
+        "ripple",
+        "splash"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -17.0,
+      "technical": {
+        "duration_sec": 1.8,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "water_slosh_soft": {
+      "asset_id": "water_slosh_soft",
+      "category": "water",
+      "filename": "water_slosh_soft.wav",
+      "relative_path": "library\\water\\water_slosh_soft.wav",
+      "sha256": "201a4d8d421e6ebd86aa2de228e5b87577ff0d8833d9955fe493b53fd5835e01",
+      "description": "Water gently shifting and sloshing inside bowl",
+      "tags": [
+        "water",
+        "slosh",
+        "bowl"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -22.0,
+      "technical": {
+        "duration_sec": 1.8,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "gentle_water_sip": {
+      "asset_id": "gentle_water_sip",
+      "category": "water",
+      "filename": "gentle_water_sip.wav",
+      "relative_path": "library\\water\\gentle_water_sip.wav",
+      "sha256": "3fbc5a44a1dfa32626b6a1b6e7a5042f1fc48a1822153581787392516fa2de3f",
+      "description": "Subtle, natural sip of water from a vessel",
+      "tags": [
+        "water",
+        "sip",
+        "foley"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -18.0,
+      "technical": {
+        "duration_sec": 0.65,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "rock_sand_footstep": {
+      "asset_id": "rock_sand_footstep",
+      "category": "footsteps",
+      "filename": "rock_sand_footstep.wav",
+      "relative_path": "library\\footsteps\\rock_sand_footstep.wav",
+      "sha256": "4392494a27fcd7c957b762592018750aad26caa9bcfaa05e3db4c68b54064fd7",
+      "description": "Footstep on rough stone and coastal sand",
+      "tags": [
+        "footstep",
+        "rock",
+        "sand",
+        "walk"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -18.0,
+      "technical": {
+        "duration_sec": 0.5,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "heavy_stone_step": {
+      "asset_id": "heavy_stone_step",
+      "category": "footsteps",
+      "filename": "heavy_stone_step.wav",
+      "relative_path": "library\\footsteps\\heavy_stone_step.wav",
+      "sha256": "d6e4ea16db56e8c4c04fcd8a7099f5e96bd77037d542b07708694052a6f1860b",
+      "description": "Resonant footstep on flat ancient sandstone",
+      "tags": [
+        "footstep",
+        "stone",
+        "plinth"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -16.0,
+      "technical": {
+        "duration_sec": 0.5,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "forest_leaf_step": {
+      "asset_id": "forest_leaf_step",
+      "category": "footsteps",
+      "filename": "forest_leaf_step.wav",
+      "relative_path": "library\\footsteps\\forest_leaf_step.wav",
+      "sha256": "5f383a915eab7323034586a4ccdaa702e2a6ef61725d8f520185e49787ec51fc",
+      "description": "Footstep crunching lightly on dry forest leaves and soil",
+      "tags": [
+        "footstep",
+        "leaf",
+        "forest"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -20.0,
+      "technical": {
+        "duration_sec": 0.5,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "wood_staff_tap": {
+      "asset_id": "wood_staff_tap",
+      "category": "impacts",
+      "filename": "wood_staff_tap.wav",
+      "relative_path": "library\\impacts\\wood_staff_tap.wav",
+      "sha256": "842956557cfadde15f2f50479cd09ebd1e2b96e1f648ae178f9e02fe3c4b8a09",
+      "description": "Hardwood walking staff tapping rocky ground",
+      "tags": [
+        "staff",
+        "wood",
+        "impact",
+        "tap"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -18.0,
+      "technical": {
+        "duration_sec": 0.55,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "clay_bowl_tap": {
+      "asset_id": "clay_bowl_tap",
+      "category": "impacts",
+      "filename": "clay_bowl_tap.wav",
+      "relative_path": "library\\impacts\\clay_bowl_tap.wav",
+      "sha256": "86492bf1245c03e537bd69d519e5a23602c27891bf55dc879224423728db6456",
+      "description": "Hand touching earthen clay bowl",
+      "tags": [
+        "clay",
+        "ceramic",
+        "bowl",
+        "contact"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -21.0,
+      "technical": {
+        "duration_sec": 0.55,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "clay_bowl_lift": {
+      "asset_id": "clay_bowl_lift",
+      "category": "impacts",
+      "filename": "clay_bowl_lift.wav",
+      "relative_path": "library\\impacts\\clay_bowl_lift.wav",
+      "sha256": "85d2a7dac4594d1d79b7e30ac67518188d140e2a261e647ace1be52236ce7ddc",
+      "description": "Earthen bowl lifted gently from ground",
+      "tags": [
+        "clay",
+        "bowl",
+        "lift"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -20.0,
+      "technical": {
+        "duration_sec": 0.55,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "clay_bowl_place": {
+      "asset_id": "clay_bowl_place",
+      "category": "impacts",
+      "filename": "clay_bowl_place.wav",
+      "relative_path": "library\\impacts\\clay_bowl_place.wav",
+      "sha256": "1b784369de9bd9ea03deb2d000ffcbe84892c6fc32df4b70480c3f9743222e52",
+      "description": "Setting earthen clay bowl down",
+      "tags": [
+        "clay",
+        "bowl",
+        "place"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -19.0,
+      "technical": {
+        "duration_sec": 0.55,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "salt_drop_water": {
+      "asset_id": "salt_drop_water",
+      "category": "impacts",
+      "filename": "salt_drop_water.wav",
+      "relative_path": "library\\impacts\\salt_drop_water.wav",
+      "sha256": "53ea9c5b45cd6600c25f395364cf33a94cc8eabf51f93108eb9d1f3c41a03c1d",
+      "description": "Small rock salt crystal dropping into water",
+      "tags": [
+        "salt",
+        "drop",
+        "water"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -16.0,
+      "technical": {
+        "duration_sec": 0.8,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "rock_press_crouch": {
+      "asset_id": "rock_press_crouch",
+      "category": "impacts",
+      "filename": "rock_press_crouch.wav",
+      "relative_path": "library\\impacts\\rock_press_crouch.wav",
+      "sha256": "9fee71c791e26af99ac5d223b03bacb664d1995c0d4c85d0a8e2ad6223d593bb",
+      "description": "Weight shifting into rock before launch",
+      "tags": [
+        "rock",
+        "pressure",
+        "crouch"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -16.0,
+      "technical": {
+        "duration_sec": 0.75,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "monumental_launch_thud": {
+      "asset_id": "monumental_launch_thud",
+      "category": "impacts",
+      "filename": "monumental_launch_thud.wav",
+      "relative_path": "library\\impacts\\monumental_launch_thud.wav",
+      "sha256": "000778bc9630e7f48f1d5403d11e821f3bed71b7d6e25be42ded3cd52bf8de12",
+      "description": "Deep physical rock thrust on launch",
+      "tags": [
+        "impact",
+        "thud",
+        "launch"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -11.0,
+      "technical": {
+        "duration_sec": 1.2,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "silk_sash_flutter": {
+      "asset_id": "silk_sash_flutter",
+      "category": "fabric",
+      "filename": "silk_sash_flutter.wav",
+      "relative_path": "library\\fabric\\silk_sash_flutter.wav",
+      "sha256": "bbd4ee0f765cbf42c493d4ba7c1809d3156ccf289d61b7c9800bd70937b167f1",
+      "description": "Silk sash and angavastra flutter in breeze",
+      "tags": [
+        "fabric",
+        "silk",
+        "sash",
+        "foley"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -22.0,
+      "technical": {
+        "duration_sec": 0.85,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "heavy_cotton_robe": {
+      "asset_id": "heavy_cotton_robe",
+      "category": "fabric",
+      "filename": "heavy_cotton_robe.wav",
+      "relative_path": "library\\fabric\\heavy_cotton_robe.wav",
+      "sha256": "50ff7c9953a774a432fc7f633d2a3dd047ebf18fda442c021979fd1495a459c8",
+      "description": "Coarse cotton dhoti and robe movement",
+      "tags": [
+        "fabric",
+        "cotton",
+        "robe"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -22.0,
+      "technical": {
+        "duration_sec": 0.85,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "fine_silk_sway": {
+      "asset_id": "fine_silk_sway",
+      "category": "fabric",
+      "filename": "fine_silk_sway.wav",
+      "relative_path": "library\\fabric\\fine_silk_sway.wav",
+      "sha256": "8cb876cba6a7d5dd1fb12f972c418287fd199589ce7ab9a8e57a9fe2d42e75ce",
+      "description": "Gentle royal silk drape motion",
+      "tags": [
+        "fabric",
+        "silk",
+        "royal"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -23.0,
+      "technical": {
+        "duration_sec": 0.85,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "stone_chisel_strike": {
+      "asset_id": "stone_chisel_strike",
+      "category": "stone",
+      "filename": "stone_chisel_strike.wav",
+      "relative_path": "library\\stone\\stone_chisel_strike.wav",
+      "sha256": "e429ddcc5a548eb2ad648c375f9bdd12a3f82de9405f026755f9c7bc384e8301",
+      "description": "Hardwood mallet striking iron chisel against sandstone with sharp chip",
+      "tags": [
+        "stone",
+        "chisel",
+        "strike",
+        "masonry"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -14.0,
+      "technical": {
+        "duration_sec": 0.45,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "stone_chisel_strike_light": {
+      "asset_id": "stone_chisel_strike_light",
+      "category": "stone",
+      "filename": "stone_chisel_strike_light.wav",
+      "relative_path": "library\\stone\\stone_chisel_strike_light.wav",
+      "sha256": "d6b4731f5ea6e64fbf6c8ba975ca9e0daf7987dc554c2439e11756f62021e3ac",
+      "description": "Precision light tap of chisel on stone relief",
+      "tags": [
+        "stone",
+        "chisel",
+        "tap"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -16.0,
+      "technical": {
+        "duration_sec": 0.38,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "steel_chisel_tap": {
+      "asset_id": "steel_chisel_tap",
+      "category": "stone",
+      "filename": "steel_chisel_tap.wav",
+      "relative_path": "library\\stone\\steel_chisel_tap.wav",
+      "sha256": "33090db13700dd1f603f25e3cd9a0b5cb15dc03619739a4264622ba803cedadd",
+      "description": "Hardened chisel tip placed against stone surface",
+      "tags": [
+        "chisel",
+        "metal",
+        "stone"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -19.0,
+      "technical": {
+        "duration_sec": 0.45,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "stone_surface_rub": {
+      "asset_id": "stone_surface_rub",
+      "category": "stone",
+      "filename": "stone_surface_rub.wav",
+      "relative_path": "library\\stone\\stone_surface_rub.wav",
+      "sha256": "bfe71aa287f38b4087c01c70f7e7b8e8040796480323e30d14c65b8c9bf871df",
+      "description": "Fingers tracing textured carved sandstone spoke",
+      "tags": [
+        "stone",
+        "rub",
+        "texture"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -22.0,
+      "technical": {
+        "duration_sec": 0.55,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "divine_tejas_swell": {
+      "asset_id": "divine_tejas_swell",
+      "category": "transitions",
+      "filename": "divine_tejas_swell.wav",
+      "relative_path": "library\\transitions\\divine_tejas_swell.wav",
+      "sha256": "c19fd78d95e997e05c582964d60116c4fc8ff78d8f3b30f2971e54211e41fac6",
+      "description": "Warm golden harmonic swell for Hanuman Tejas power awakening",
+      "tags": [
+        "transition",
+        "swell",
+        "aura",
+        "divine"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -13.0,
+      "technical": {
+        "duration_sec": 3.5,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "celestial_shimmer": {
+      "asset_id": "celestial_shimmer",
+      "category": "transitions",
+      "filename": "celestial_shimmer.wav",
+      "relative_path": "library\\transitions\\celestial_shimmer.wav",
+      "sha256": "5b682dd956f4818b2eb13dee019a96c517cd2f482eb5ece9bd501d12f04a14c5",
+      "description": "Subtle ethereal harmonic shimmer on Yaksha reveal",
+      "tags": [
+        "shimmer",
+        "celestial",
+        "yaksha"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -18.0,
+      "technical": {
+        "duration_sec": 2.8,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "divine_dharma_triumph": {
+      "asset_id": "divine_dharma_triumph",
+      "category": "transitions",
+      "filename": "divine_dharma_triumph.wav",
+      "relative_path": "library\\transitions\\divine_dharma_triumph.wav",
+      "sha256": "6d061c9d5c3b1c1d26dca61fe4542288bbe211667dca0c716b34791ed94cd990",
+      "description": "Harmonic warmth as dharma triumphs and brothers are revived",
+      "tags": [
+        "drone",
+        "warmth",
+        "dharma"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -15.0,
+      "technical": {
+        "duration_sec": 3.5,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "vedic_tanpura_drone": {
+      "asset_id": "vedic_tanpura_drone",
+      "category": "transitions",
+      "filename": "vedic_tanpura_drone.wav",
+      "relative_path": "library\\transitions\\vedic_tanpura_drone.wav",
+      "sha256": "8a5f080947c8b6fa0e2f5abd094848c0af2b4e6ba5ac94bb66344891d16a03e6",
+      "description": "Meditative acoustic tanpura drone for Tat Tvam Asi philosophical revelation",
+      "tags": [
+        "tanpura",
+        "drone",
+        "vedic",
+        "meditation"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -17.0,
+      "technical": {
+        "duration_sec": 4.5,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    },
+    "temple_gong_sunrise": {
+      "asset_id": "temple_gong_sunrise",
+      "category": "transitions",
+      "filename": "temple_gong_sunrise.wav",
+      "relative_path": "library\\transitions\\temple_gong_sunrise.wav",
+      "sha256": "69d7c2888e8dbc94552b8051b2dddea59e763e224a24b7dc1d574fcb35073c49",
+      "description": "Deep bronze temple bell resonance over Konark sunrise",
+      "tags": [
+        "bell",
+        "gong",
+        "temple",
+        "konark"
+      ],
+      "attack_ms": 15,
+      "default_gain_db": -15.0,
+      "technical": {
+        "duration_sec": 3.8,
+        "sample_rate": 48000,
+        "channels": 2,
+        "integrated_lufs": -24.0,
+        "true_peak_dbtp": -6.0
+      }
+    }
+  },
+  "updated_at": "2026-11-20T16:11:57.515197+00:00"
+}

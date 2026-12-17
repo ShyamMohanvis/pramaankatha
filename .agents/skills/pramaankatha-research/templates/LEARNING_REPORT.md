@@ -1,0 +1,15 @@
+# PK pre-script learning report
+- Idea ID / research run / snapshot date:
+- Latest verified export / competitor coverage:
+- Sources and exact passages, tradition, rights:
+- Comparable own-account sample (duration/format/window):
+- Natural story length and minimum time for a satisfying payoff:
+- Comparable public examples and their observable performance:
+- Current destination duration requirements, source and check date:
+- Selected duration, rationale, confidence and post-publication evaluation:
+- Measured results (or cold start):
+- Public observations vs estimates:
+- Three proposed changes with evidence and confidence:
+- Primary experiment variable / success metric:
+- Duplicates checked / Ready / user approval:
+- Blockers / production decision:

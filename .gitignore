@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Caches, temp, renders, outputs
+.cache/
+.pk-cache/
+.pk-workflow/
+renders/
+temp/
+tmp/
+*.mp4
+*.mov
+*.mkv
+!audio/**/*.wav
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.sig
+credentials*.json
+*secret*
+*token*
+
+# OS
+.DS_Store
+Thumbs.db

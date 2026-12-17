@@ -1,0 +1,181 @@
+{
+  "production_id": "daily03_upanishad_salt",
+  "category": "UPANISHAD",
+  "title": "नमक दिखता नहीं—फिर भी मौजूद क्यों? उपनिषद का अद्भुत प्रयोग",
+  "opening_hook": "ऋषि ने पानी में नमक डाला—और अगले दिन एक प्रश्न किया।",
+  "source": {
+    "citation": "Chāndogya Upaniṣad 6.13, Uddālaka Āruṇi and Śvetaketu",
+    "urls": [
+      "https://en.mouseia.org/texts/chandogya-upanishad/section-110",
+      "https://upanishads.org.in/u/chhandogya"
+    ],
+    "fidelity_note": "The experiment is an analogy for subtle reality and Self (ātman), not a literal chemistry proof of metaphysical doctrine. Preserve ancient teaching context; no claim scientific demonstration proves Brahman."
+  },
+  "narration": {
+    "language": "hi-IN",
+    "text": "छांदोग्य उपनिषद में ऋषि उद्दालक ने अपने पुत्र श्वेतकेतु को एक अनोखा प्रयोग कराया। उन्होंने कहा, यह नमक पानी में डाल दो। अगले दिन नमक दिखाई नहीं दिया। ऋषि ने पूछा, ऊपर का पानी चखो। स्वाद कैसा है? श्वेतकेतु बोला, नमकीन। बीच और नीचे का पानी भी नमकीन था। तब पिता ने समझाया, जो आँखों से नहीं दिखता, वह भी उपस्थित हो सकता है। इसी उदाहरण से उन्होंने आत्मा के सूक्ष्म स्वरूप की शिक्षा दी। उपनिषद का प्रश्न था—हम जो देखते हैं, क्या सत्य केवल उतना ही है?",
+    "word_count_approx": 88,
+    "expected_duration_sec_at_135_wpm": 39.1,
+    "narration_style": "warm dramatic Indian male Hindi; devout respectful; crisp pronunciation",
+    "audio_is_authoritative": true
+  },
+  "characters": [
+    {
+      "id": "uddalaka",
+      "design": "elder learned sage with expressive eyebrows, white beard, saffron-ochre drape, seated on mat, anatomically balanced",
+      "actions": [
+        "teach",
+        "offer_salt",
+        "ask",
+        "smile"
+      ]
+    },
+    {
+      "id": "shvetaketu",
+      "design": "young adult student with tied hair, white/cream simple cloth, curiosity and humility visible in face",
+      "actions": [
+        "drop_salt",
+        "stir",
+        "inspect",
+        "taste",
+        "think"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "03_01",
+      "beat": "नमक का रहस्य",
+      "narration_exact_span": "छांदोग्य उपनिषद में ऋषि उद्दालक ने अपने पुत्र श्वेतकेतु को एक अनोखा प्रयोग कराया।",
+      "environment_and_visual": "Peaceful ancient Indian hermitage classroom, clay bowl center stage",
+      "code_animation_actions": "Uddalaka sits and holds small salt pinch; Shvetaketu leans forward attentively",
+      "camera_and_framing": "Two-shot then tight bowl focus",
+      "sound_design": "Birds and low tanpura",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "03_02",
+      "beat": "पानी में नमक",
+      "narration_exact_span": "उन्होंने कहा, यह नमक पानी में डाल दो।",
+      "environment_and_visual": "Clay cup with transparent water and distinct white salt crystals",
+      "code_animation_actions": "Salt falls from fingers into water; suspended grains dissolve mathematically; tiny ripples",
+      "camera_and_framing": "Macro side view showing hand-bowl contact",
+      "sound_design": "Soft water and clay sounds",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "03_03",
+      "beat": "अगली सुबह",
+      "narration_exact_span": "अगले दिन नमक दिखाई नहीं दिया।",
+      "environment_and_visual": "Same clay cup with morning light at dawn, no visible salt",
+      "code_animation_actions": "Camera same geometry then light shift; Shvetaketu peers inside, looks puzzled",
+      "camera_and_framing": "Matched shot to communicate next day",
+      "sound_design": "Morning birds",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "03_04",
+      "beat": "स्वाद का प्रश्न",
+      "narration_exact_span": "ऋषि ने पूछा, ऊपर का पानी चखो। स्वाद कैसा है? श्वेतकेतु बोला, नमकीन।",
+      "environment_and_visual": "Sage points to cup rim; student tastes small spoonful",
+      "code_animation_actions": "Real hand-spoon-mouth action; student nods with realization; no lip-sync to external narrator",
+      "camera_and_framing": "Close-up of spoon and expression",
+      "sound_design": "Subtle pluck",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "03_05",
+      "beat": "तीनों स्तर",
+      "narration_exact_span": "बीच और नीचे का पानी भी नमकीन था।",
+      "environment_and_visual": "Cutaway schematic of single cup as code vector graphic indicating top/middle/bottom, no glitzy pseudo-science",
+      "code_animation_actions": "Three sampled points visually marked; liquid remains transparent; same cup stays physically consistent",
+      "camera_and_framing": "Macro cutaway then student reaction",
+      "sound_design": "Gentle percussive accents",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "03_06",
+      "beat": "सूक्ष्म शिक्षा",
+      "narration_exact_span": "तब पिता ने समझाया, जो आँखों से नहीं दिखता, वह भी उपस्थित हो सकता है। इसी उदाहरण से उन्होंने आत्मा के सूक्ष्म स्वरूप की शिक्षा दी। उपनिषद का प्रश्न था—हम जो देखते हैं, क्या सत्य केवल उतना ही है?",
+      "environment_and_visual": "Hermitage returns, father and student in warm balanced two-shot",
+      "code_animation_actions": "Sage opens palm; student bows head thoughtfully; subtle sunlight moves through leaves",
+      "camera_and_framing": "Medium close-up on both, end question in readable subtitle area",
+      "sound_design": "Reflective bansuri ending",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    }
+  ],
+  "social": {
+    "short_title": "नमक पानी में गायब—उपनिषद का रहस्य | छांदोग्य 6.13",
+    "caption": "ऋषि उद्दालक ने श्वेतकेतु को नमक और पानी से क्या सिखाया? यह उपनिषद की दार्शनिक उपमा है—प्रयोग से आत्मा का वैज्ञानिक प्रमाण होने का दावा नहीं। स्रोत: छांदोग्य उपनिषद 6.13।",
+    "hashtags": [
+      "#Upanishad",
+      "#ChandogyaUpanishad",
+      "#Vedanta",
+      "#HindiEducation",
+      "#PramaanKatha"
+    ]
+  },
+  "common": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "target_duration_sec": 42,
+      "duration_policy": "final based on approved audio; no artificial forcing"
+    },
+    "pipeline": {
+      "root": "D:\\Video maker\\reel",
+      "visual_renderer": "existing TypeScript Canvas 2D character illustration engine",
+      "orchestration": "Python",
+      "final_encode": "FFmpeg",
+      "audio_provider": "ElevenLabs",
+      "voice": "Hindi-capable male voice ID configured via environment",
+      "script_to_timeline": "audio first; align and compute all frames",
+      "image_policy": "no JPG/PNG/WebP scene assets, no image slideshows, no Blender",
+      "approvals": {
+        "auto_publish": false,
+        "publish_approved": false,
+        "voice_approved": false,
+        "creative_approval": "PENDING_USER_REVIEW"
+      }
+    },
+    "qc": [
+      "scriptural or historical source notes and adaptation clearly distinguished",
+      "no runtime bitmap artwork, static slideshows, or camera-only motion",
+      "all scenes have character/object animation that matches spoken narrative",
+      "same character proportions/costume across shots",
+      "correct physically readable hand/prop contact",
+      "audio/subtitle sync measured from final ElevenLabs audio",
+      "Hindi Devanagari glyph-tested safe caption area",
+      "30 fps integer frame timing, full metadata, Rec.709",
+      "48 kHz stereo final mix, -15.5 ±0.5 LUFS, true peak <= -1.5 dBTP",
+      "cut boundary and key interaction frame review",
+      "verify actual rendered MP4 and human creative approval",
+      "publish only with separately explicit authorization"
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "production_id": "daily02_mahabharata_nakula",
+  "category": "MAHABHARATA",
+  "title": "युधिष्ठिर ने भीम-अर्जुन को नहीं, नकुल को क्यों चुना?",
+  "opening_hook": "यक्ष ने एक भाई को जीवन देने को कहा—नकुल ही क्यों?",
+  "source": {
+    "citation": "Mahābhārata, Vana Parva, Yakṣa Praśna / Āraṇeya episode; numbering varies by edition",
+    "urls": [
+      "https://rarebooksocietyofindia.org/book_archive/Mahabharata%20-%20Vana%20Parva.pdf",
+      "https://isha.sadhguru.org/en/wisdom/article/mahabharat-ep39-yudhishthira-answers-yakshas-questions"
+    ],
+    "fidelity_note": "Yudhishthira chooses Nakula to preserve a surviving son for each of Kunti and Madri. Other four brothers lie motionless after ignoring a warning; depict respectful unconsciousness rather than graphic death. Yaksha appearance is interpretation, not canonical exact visual design."
+  },
+  "narration": {
+    "language": "hi-IN",
+    "text": "महाभारत में यक्ष ने युधिष्ठिर से एक अनोखा प्रश्न किया। उनके चारों भाई सरोवर के पास निश्चेष्ट पड़े थे। यक्ष ने कहा, एक भाई का जीवन चुनो। सबको लगा, युधिष्ठिर भीम या अर्जुन को चुनेंगे। लेकिन उन्होंने कहा, नकुल। क्यों? युधिष्ठिर बोले, माता कुंती का एक पुत्र मैं जीवित हूँ। माता माद्री का भी एक पुत्र जीवित रहना चाहिए। यक्ष उनके न्याय से प्रसन्न हुआ और सभी भाइयों को जीवन मिला। धर्म का अर्थ केवल अपने प्रिय को चुनना नहीं, सबके साथ न्याय करना भी है।",
+    "word_count_approx": 86,
+    "expected_duration_sec_at_135_wpm": 38.2,
+    "narration_style": "warm dramatic Indian male Hindi; devout respectful; crisp pronunciation",
+    "audio_is_authoritative": true
+  },
+  "characters": [
+    {
+      "id": "yudhishthira",
+      "design": "adult dharmic Pandava king in exile, muted bark-brown clothing, calm but concerned eyes, consistent simple hair and no royal crown",
+      "actions": [
+        "kneel",
+        "listen",
+        "answer",
+        "choose",
+        "relief"
+      ]
+    },
+    {
+      "id": "yaksha",
+      "design": "mysterious dignified forest guardian, use silhouette/light and speaking presence; avoid arbitrary demon-horror motifs",
+      "actions": [
+        "appear",
+        "question",
+        "grant"
+      ]
+    },
+    {
+      "id": "nakula",
+      "design": "young Pandava warrior in forest clothing, lying motionless then sitting up",
+      "actions": [
+        "unconscious",
+        "awaken",
+        "rise"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "02_01",
+      "beat": "अचानक प्रश्न",
+      "narration_exact_span": "महाभारत में यक्ष ने युधिष्ठिर से एक अनोखा प्रश्न किया।",
+      "environment_and_visual": "Mysterious wooded lake, shafts of filtered midday light",
+      "code_animation_actions": "Yudhishthira stops at lake; hears unseen voice; forest birds silence",
+      "camera_and_framing": "From water ripple into tense face close-up",
+      "sound_design": "Unseen deep resonance",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "02_02",
+      "beat": "चार भाई मौन",
+      "narration_exact_span": "उनके चारों भाई सरोवर के पास निश्चेष्ट पड़े थे।",
+      "environment_and_visual": "Four Pandava brothers motionless at edge; no violence",
+      "code_animation_actions": "Yudhishthira moves from brother to brother; checks shoulder gently; stunned blink",
+      "camera_and_framing": "Wide then medium close-up",
+      "sound_design": "Wind and near silence",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "02_03",
+      "beat": "चुनाव",
+      "narration_exact_span": "यक्ष ने कहा, एक भाई का जीवन चुनो। सबको लगा, युधिष्ठिर भीम या अर्जुन को चुनेंगे।",
+      "environment_and_visual": "Yaksha as dignified reflection/forest guardian; Yudhishthira stands",
+      "code_animation_actions": "Guardian raises palm; Yudhishthira looks towards Bhima and Arjuna",
+      "camera_and_framing": "Over-shoulder exchange, no big glowing orb",
+      "sound_design": "Low tanpura with pause",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "02_04",
+      "beat": "नकुल का नाम",
+      "narration_exact_span": "लेकिन उन्होंने कहा, नकुल। क्यों?",
+      "environment_and_visual": "Sudden close-up on Yudhishthira; Nakula in midground",
+      "code_animation_actions": "Yudhishthira makes deliberate hand gesture toward Nakula; Yaksha tilts head",
+      "camera_and_framing": "Medium reaction cut, visual hook beat",
+      "sound_design": "Single restrained bell",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "02_05",
+      "beat": "दो माताओं का न्याय",
+      "narration_exact_span": "युधिष्ठिर बोले, माता कुंती का एक पुत्र मैं जीवित हूँ। माता माद्री का भी एक पुत्र जीवित रहना चाहिए।",
+      "environment_and_visual": "Forest dissolved into subtle balanced visual of two mothers as memory silhouettes, not physical present characters",
+      "code_animation_actions": "Hands gesture equal halves, foreground composition equal visual weight; camera returns to real forest",
+      "camera_and_framing": "Balanced composition and face close-up",
+      "sound_design": "Warm strings, not sensational",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    },
+    {
+      "shot_id": "02_06",
+      "beat": "जीवन लौट आया",
+      "narration_exact_span": "यक्ष उनके न्याय से प्रसन्न हुआ और सभी भाइयों को जीवन मिला। धर्म का अर्थ केवल अपने प्रिय को चुनना नहीं, सबके साथ न्याय करना भी है।",
+      "environment_and_visual": "Nakula and other brothers recover, Yudhishthira grateful",
+      "code_animation_actions": "Nakula opens eyes, presses hand against ground, rises; brothers reunite, meaningful contact",
+      "camera_and_framing": "Medium recovery close-up then composed wide",
+      "sound_design": "Warm resolution",
+      "timing": {
+        "start_frame": null,
+        "end_frame": null,
+        "status": "CALCULATE_FROM_APPROVED_ELEVENLABS_AUDIO"
+      }
+    }
+  ],
+  "social": {
+    "short_title": "युधिष्ठिर ने नकुल को ही क्यों चुना? | महाभारत का यक्ष प्रश्न",
+    "caption": "जब यक्ष ने केवल एक भाई को जीवन देने की बात कही, युधिष्ठिर ने न्याय का अद्भुत उदाहरण दिया। स्रोत: महाभारत, वनपर्व, यक्ष प्रश्न प्रसंग।",
+    "hashtags": [
+      "#Mahabharat",
+      "#YakshaPrashna",
+      "#Yudhishthira",
+      "#Nakula",
+      "#PramaanKatha"
+    ]
+  },
+  "common": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "target_duration_sec": 42,
+      "duration_policy": "final based on approved audio; no artificial forcing"
+    },
+    "pipeline": {
+      "root": "D:\\Video maker\\reel",
+      "visual_renderer": "existing TypeScript Canvas 2D character illustration engine",
+      "orchestration": "Python",
+      "final_encode": "FFmpeg",
+      "audio_provider": "ElevenLabs",
+      "voice": "Hindi-capable male voice ID configured via environment",
+      "script_to_timeline": "audio first; align and compute all frames",
+      "image_policy": "no JPG/PNG/WebP scene assets, no image slideshows, no Blender",
+      "approvals": {
+        "auto_publish": false,
+        "publish_approved": false,
+        "voice_approved": false,
+        "creative_approval": "PENDING_USER_REVIEW"
+      }
+    },
+    "qc": [
+      "scriptural or historical source notes and adaptation clearly distinguished",
+      "no runtime bitmap artwork, static slideshows, or camera-only motion",
+      "all scenes have character/object animation that matches spoken narrative",
+      "same character proportions/costume across shots",
+      "correct physically readable hand/prop contact",
+      "audio/subtitle sync measured from final ElevenLabs audio",
+      "Hindi Devanagari glyph-tested safe caption area",
+      "30 fps integer frame timing, full metadata, Rec.709",
+      "48 kHz stereo final mix, -15.5 ±0.5 LUFS, true peak <= -1.5 dBTP",
+      "cut boundary and key interaction frame review",
+      "verify actual rendered MP4 and human creative approval",
+      "publish only with separately explicit authorization"
+    ]
+  }
+}
