@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "lock_policy": "ANIMATION_LOCK.json (src/renderer and assets/characters)",
+  "rendering_backend": "Pure TypeScript Canvas 2D + Headless Chromium",
+  "characters": [
+    {
+      "id": "hanuman_premium",
+      "name": "Hanuman",
+      "tradition": "Ramayan",
+      "module": "src/renderer/characters/premium/hanuman_premium.ts",
+      "rig_support": "src/renderer/animation/skeletal_rig.ts",
+      "capabilities": ["skeletal_ik", "tail_chain", "mudras", "facial_expressions", "walk_cycle", "leap_pose", "dhoti_cloth"],
+      "palette": {"skin": "#D98A54", "dhoti": "#FF8C1A", "gold": "#FFD166"},
+      "status": "verified"
+    },
+    {
+      "id": "jambavan_premium",
+      "name": "Jambavan",
+      "tradition": "Ramayan",
+      "module": "src/renderer/characters/premium/jambavan_premium.ts",
+      "rig_support": "src/renderer/characters/premium/anatomy.ts",
+      "capabilities": ["elder_posture", "counsel_gestures", "facial_expressions", "fur_silhouette", "head_movement"],
+      "palette": {"fur": "#3D2B24", "silver_beard": "#D6CFC7", "accent": "#C9963B"},
+      "status": "verified"
+    },
+    {
+      "id": "krishna_code",
+      "name": "Krishna",
+      "tradition": "Puranic / Mahabharat",
+      "module": "src/renderer/characters/krishna_code/character.ts",
+      "rig_support": "src/renderer/characters/krishna_code/limbs.ts",
+      "capabilities": ["tribhanga_pose", "crown_peacock", "mudras", "facial_expressions", "pitambara_drape", "eye_movement"],
+      "palette": {"skin": "#2C6B9E", "pitambara": "#F4B41A", "crown_gold": "#FFD166"},
+      "status": "verified"
+    },
+    {
+      "id": "sudama_code",
+      "name": "Sudama",
+      "tradition": "Puranic (Bhagavata)",
+      "module": "src/renderer/characters/sudama_code/character.ts",
+      "rig_support": "src/renderer/characters/sudama_code/bundle.ts",
+      "capabilities": ["humble_posture", "tandula_bundle_prop", "facial_expressions", "walk_cycle", "embrace_pose"],
+      "palette": {"skin": "#C98E6B", "dhoti": "#E6D8C3"},
+      "status": "verified"
+    },
+    {
+      "id": "susheela_code",
+      "name": "Susheela",
+      "tradition": "Puranic (Bhagavata)",
+      "module": "src/renderer/characters/susheela_code/character.ts",
+      "rig_support": "src/renderer/characters/susheela_code/clothing.ts",
+      "capabilities": ["saree_drape", "facial_expressions", "counsel_gestures"],
+      "palette": {"skin": "#D49B78", "saree": "#B5483A"},
+      "status": "verified"
+    },
+    {
+      "id": "karna",
+      "name": "Karna",
+      "tradition": "Mahabharat",
+      "module": "src/renderer/characters/daily_characters/karna.ts",
+      "rig_support": "src/renderer/props/daily_props/karna_props.ts",
+      "capabilities": ["kavacha_kundala", "standing_pose", "daan_gesture", "facial_expressions"],
+      "palette": {"skin": "#C68456", "armor_gold": "#F2C14E", "angavastra": "#A62639"},
+      "status": "implemented"
+    },
+    {
+      "id": "shiva_neelkanth",
+      "name": "Shiva (Neelkanth)",
+      "tradition": "Puranic",
+      "module": "src/renderer/characters/daily_characters/shiva_neelkanth.ts",
+      "rig_support": "src/renderer/illustration/lighting.ts",
+      "capabilities": ["neelkanth_throat_glow", "crescent_moon", "jata_hair", "meditative_pose"],
+      "palette": {"skin": "#CBD5E1", "throat_blue": "#2563EB", "tiger_skin": "#B45309"},
+      "status": "implemented"
+    },
+    {
+      "id": "yudhishthira_premium",
+      "name": "Yudhishthira",
+      "tradition": "Mahabharat",
+      "module": "src/renderer/characters/premium/yudhishthira_premium.ts",
+      "rig_support": "src/renderer/characters/premium/anatomy.ts",
+      "capabilities": ["royal_posture", "reflective_expression", "hand_gestures"],
+      "palette": {"skin": "#C88D66", "garment": "#D97706", "gold": "#FBBF24"},
+      "status": "implemented"
+    },
+    {
+      "id": "sculptor_premium",
+      "name": "Konark Sculptor",
+      "tradition": "Cultural Heritage",
+      "module": "src/renderer/characters/premium/sculptor_premium.ts",
+      "rig_support": "src/renderer/props/daily_props/konark_wheel.ts",
+      "capabilities": ["chisel_action", "focused_expression", "workshop_posture"],
+      "palette": {"skin": "#9E6444", "dhoti": "#E2D5C1"},
+      "status": "implemented"
+    },
+    {
+      "id": "upanishad_characters_premium",
+      "name": "Uddalaka & Shvetaketu",
+      "tradition": "Upanishadic",
+      "module": "src/renderer/characters/premium/upanishad_characters_premium.ts",
+      "rig_support": "src/renderer/props/daily_props/salt_experiment.ts",
+      "capabilities": ["guru_shishya_dialogue", "water_bowl_prop", "contemplative_expressions"],
+      "palette": {"skin": "#B87A56", "angavastra": "#F59E0B"},
+      "status": "implemented"
+    }
+  ]
+}

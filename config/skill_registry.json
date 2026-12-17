@@ -1,0 +1,764 @@
+{
+  "schema_version": 1,
+  "skill_count": 32,
+  "workflow_count": 14,
+  "workflows": {
+    "mythological_research": {
+      "description": "Primary text research across Ramayan, Mahabharat, Puranas, and Upanishads.",
+      "skills": [
+        "pramaankatha-story-research",
+        "pramaankatha-research"
+      ]
+    },
+    "source_verification": {
+      "description": "Verify primary text editions, chapters/verses, and distinguish textual vs regional lore.",
+      "skills": [
+        "pramaankatha-story-research",
+        "pramaankatha-research"
+      ]
+    },
+    "story_selection": {
+      "description": "Select non-duplicate high-retention stories from intelligence & history.",
+      "skills": [
+        "pramaankatha-research",
+        "pramaankatha-growth-review",
+        "ig-viral"
+      ]
+    },
+    "hook_generation": {
+      "description": "Engineer 3-second triple-layer hooks and curiosity gaps for devotional reels.",
+      "skills": [
+        "kallaway-content-engine",
+        "ig-reel",
+        "hooks-create"
+      ]
+    },
+    "script_development": {
+      "description": "Write Hindi/Hinglish narrated scripts with Bharata pacing and CTA KATHA.",
+      "skills": [
+        "pramaankatha-story-research",
+        "ig-reel",
+        "ig-human",
+        "ig-caption"
+      ]
+    },
+    "character_design": {
+      "description": "Design and verify culturally authentic, consistent Canvas 2D character rigs.",
+      "skills": [
+        "reel-reanimate",
+        "pramaankatha-visual-qa"
+      ]
+    },
+    "storyboarding": {
+      "description": "Plan timed beat-by-beat visual scenes, framing, and emotional arcs.",
+      "skills": [
+        "kallaway-content-engine",
+        "pramaankatha-reference-motion",
+        "ig-reel"
+      ]
+    },
+    "cinematic_direction": {
+      "description": "Select camera moves, depth parallax, lighting, and motivated transitions.",
+      "skills": [
+        "pramaankatha-reference-motion",
+        "reel-reanimate"
+      ]
+    },
+    "motion_design": {
+      "description": "Implement deterministic Canvas 2D skeletal, cloth, and atmospheric motion.",
+      "skills": [
+        "reel-reanimate",
+        "pramaankatha-reference-motion",
+        "piv-implement"
+      ]
+    },
+    "narration_audio": {
+      "description": "Produce Hindi/Hinglish narration, CC0 foley, music cues, and -14/-15 LUFS mix.",
+      "skills": [
+        "pramaankatha-music-director",
+        "pramaankatha-sound-qa"
+      ]
+    },
+    "rendering": {
+      "description": "Bundle TypeScript Canvas 2D scenes and render headless Chromium frames to H.264.",
+      "skills": [
+        "piv-validate",
+        "prime-codebase"
+      ]
+    },
+    "quality_inspection": {
+      "description": "Inspect decoded frames, contact sheets, audio loudness, and caption bounds.",
+      "skills": [
+        "pramaankatha-visual-qa",
+        "pramaankatha-sound-qa",
+        "pramaankatha-release-gate"
+      ]
+    },
+    "selective_repair": {
+      "description": "Diagnose scene defects and run bounded targeted re-renders.",
+      "skills": [
+        "pramaankatha-self-repairing",
+        "piv-review-changes",
+        "piv-validate"
+      ]
+    },
+    "final_export": {
+      "description": "Package verified MP4, contact sheets, captions, and release QA receipts.",
+      "skills": [
+        "pramaankatha-release-gate",
+        "pramaankatha-self-improving",
+        "ig-caption"
+      ]
+    }
+  },
+  "aliases": {
+    "storytelling": "script_development",
+    "research": "mythological_research",
+    "story": "story_selection",
+    "storyboard": "storyboarding",
+    "qa": "quality_inspection",
+    "repair": "selective_repair",
+    "export": "final_export",
+    "audio": "narration_audio",
+    "render": "rendering",
+    "motion": "motion_design",
+    "character": "character_design",
+    "hooks": "hook_generation"
+  },
+  "skills": [
+    {
+      "name": "hooks-create",
+      "path": ".agents/skills/hooks-create/SKILL.md",
+      "description": "Author deterministic guardrails, project CLI checks, preflight gates, and pre-commit hooks for Reel Studio. Guarantees non-negotiable invariants (secret blocking, dangerous command prevention, test enforcement) at the tooling layer.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "hook_generation"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "ig-audit",
+      "path": ".agents/skills/ig-audit/SKILL.md",
+      "description": "Post-mortem on what the user has already posted - which reels actually worked, why, and what to stop making. Use when the user pastes their Instagram insights or past posts and asks \"what's working\", \"why did this flop\", \"read my analytics\", \"audit my content\", or wants to know what to do more of.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "general"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "ig-caption",
+      "path": ".agents/skills/ig-caption/SKILL.md",
+      "description": "Write the Instagram caption - the line that survives the \"... more\" cut, the body, the single ask, the search terms and the three hashtags - and lint it before it goes out. Use when the user says \"write the caption\", \"caption this\", \"what do I put in the description\", has a reel or a carousel ready and needs the text, or asks about hashtags.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [
+        "python3"
+      ],
+      "applicable_workflows": [
+        "script_development",
+        "final_export"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": true,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "Requires local workspace context."
+    },
+    {
+      "name": "ig-carousel",
+      "path": ".agents/skills/ig-carousel/SKILL.md",
+      "description": "Build an Instagram carousel - the cover that earns the swipe, slide-by-slide copy, and the 1080x1350 files to upload. Use when the user says \"carousel\", \"slides\", \"swipe post\", \"turn this into a carousel\", or has a list-shaped or step-shaped idea that would die as a single image.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "general"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "ig-comment",
+      "path": ".agents/skills/ig-comment/SKILL.md",
+      "description": "Write comments on other people's Instagram posts and reels that read as a person with an opinion, not a bot. Use when the user pastes a post or a reel and wants a comment, says \"comment on this\", \"engage with this\", \"what do I say here\", or wants a batch for their daily engagement round.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "general"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "ig-dm",
+      "path": ".agents/skills/ig-dm/SKILL.md",
+      "description": "Write Instagram DMs that get replies - the keyword delivery, the first message to someone who engaged, the collab pitch, and the two follow-ups. Use when the user says \"DM this person\", \"what do I send them\", \"outreach message\", \"how do I follow up\", \"pitch this brand\", or is reaching out to someone specific.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "general"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "ig-human",
+      "path": ".agents/skills/ig-human/SKILL.md",
+      "description": "Strip the machine fingerprint out of any draft - em dashes, AI slop words, invisible watermark characters - and score it against a five-check detection panel before it goes out. Use whenever text needs to sound human, when the user says humanize, \"does this sound like AI\", \"remove the em dashes\", \"de-slop this\", \"this sounds like ChatGPT\", or before any caption, script, comment, reply or DM is shown to the user.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [
+        "python3"
+      ],
+      "applicable_workflows": [
+        "script_development"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": true,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "Requires local workspace context."
+    },
+    {
+      "name": "ig-plan",
+      "path": ".agents/skills/ig-plan/SKILL.md",
+      "description": "Build the week on Instagram - what to post, which format, when, and who to engage with. Use when the user says \"plan my week\", \"what should I post\", \"content calendar\", \"I have nothing to post about\", or wants a posting schedule and an engagement list.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "general"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "ig-profile",
+      "path": ".agents/skills/ig-profile/SKILL.md",
+      "description": "Score an Instagram profile out of 100 against a 12-part rubric and rewrite the parts that lose points - name field, bio, link, highlights, pinned three, grid. Use when the user says \"optimize my profile\", \"fix my bio\", \"score my Instagram\", \"why don't people follow me\", or pastes their profile and asks how it reads.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "general"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "ig-reel",
+      "path": ".agents/skills/ig-reel/SKILL.md",
+      "description": "Write an Instagram Reel from a raw idea - hook options off 26 formulas, the spoken script, the on-screen text, and a timed beat sheet - in the user's own voice and scored before they shoot it. Use whenever the user wants a Reel, a short-form video script, a hook, a voiceover, \"make a reel about X\", \"what should I say in this video\", or is about to record and does not have the first line yet.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [
+        "python3"
+      ],
+      "applicable_workflows": [
+        "hook_generation",
+        "script_development",
+        "storyboarding"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": true,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "Requires local workspace context."
+    },
+    {
+      "name": "ig-reply",
+      "path": ".agents/skills/ig-reply/SKILL.md",
+      "description": "Handle the comments under the user's own reels and posts - draft replies to the ones worth answering, sorted by which ones are. Use when the user pastes their comments, says \"reply to these\", \"handle my comments\", \"someone said X on my reel\", or is dealing with a critic, a hater or a lead in the comments.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "general"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "ig-repurpose",
+      "path": ".agents/skills/ig-repurpose/SKILL.md",
+      "description": "Turn one long asset - a YouTube video, podcast, livestream, newsletter, blog post or client call - into a week of reels and carousels. Use when the user says \"repurpose this\", \"turn this into reels\", \"I have a video/podcast/ transcript\", \"cut this up\", or pastes something long and wants it on Instagram.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "general"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "ig-story",
+      "path": ".agents/skills/ig-story/SKILL.md",
+      "description": "Write the day's Instagram Stories - the frame-by-frame sequence, which stickers to use where, and the one that moves people into the DMs. Use when the user says \"stories\", \"what do I post on my story\", \"story sequence\", \"poll idea\", \"I have nothing to story about\", or wants to sell something without making a post about it.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "general"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "ig-viral",
+      "path": ".agents/skills/ig-viral/SKILL.md",
+      "description": "Go and find the reels that are actually working right now in the user's niche, rank them by how far each beat its own account, name the hook formula each one used, and turn that into a swipe file they can shoot from. Use when the user says \"find viral videos\", \"what's working right now\", \"what are people posting in my niche\", \"reverse engineer this account\", \"build me a swipe file\", \"why is this reel doing numbers\", or asks what to make next and has no evidence to answer with.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [
+        "python3"
+      ],
+      "applicable_workflows": [
+        "story_selection"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": true,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "Requires local workspace context."
+    },
+    {
+      "name": "kallaway-content-engine",
+      "path": ".agents/skills/kallaway-content-engine/SKILL.md",
+      "description": "Complete end-to-end short-form content creation, outlier ideation, 3-step hook engineering, Lock-In Zone, But/Therefore storytelling, visual pacing, and Carousel+Reel funnel skill adapted from @kallawaymarketing for Pramaan Katha.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "hook_generation",
+        "storyboarding"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "piv-implement",
+      "path": ".agents/skills/piv-implement/SKILL.md",
+      "description": "Executes an implementation plan task-by-task with validation after each step. Use when executing a structured engineering plan in Reel Studio.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "motion_design"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "piv-plan-implementation",
+      "path": ".agents/skills/piv-plan-implementation/SKILL.md",
+      "description": "Creates a comprehensive, context-rich implementation plan through deep codebase analysis and clarifying questions before writing code. Use when planning an engineering feature, bug fix, or pipeline modification in Reel Studio.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "general"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "piv-review-changes",
+      "path": ".agents/skills/piv-review-changes/SKILL.md",
+      "description": "Performs technical code review on modified files for bugs, security risks, code-only rendering violations, and mobile safe zone compliance before committing.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "selective_repair"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "piv-validate",
+      "path": ".agents/skills/piv-validate/SKILL.md",
+      "description": "Runs Reel Studio's full validation suite — TypeScript checks, distribution tests, code-only renderer verification, audio manifest integrity, and publishing safety gates.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "rendering",
+        "selective_repair"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "pramaankatha-growth-review",
+      "path": ".agents/skills/pramaankatha-growth-review/SKILL.md",
+      "description": "Review authorized aggregate performance for devotional content, propose testable retention and packaging improvements without engagement spam or fabricated claims.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "story_selection"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": true
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "pramaankatha-music-director",
+      "path": ".agents/skills/pramaankatha-music-director/SKILL.md",
+      "description": "Design music-first devotional edits, analyze owner-approved music, map beats and phrase changes, and verify sound-to-motion synchronization.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "narration_audio"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": true
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "pramaankatha-reference-motion",
+      "path": ".agents/skills/pramaankatha-reference-motion/SKILL.md",
+      "description": "Analyze a supplied devotional edit and translate its pacing, visual movement and composition into original deterministic code-only animation.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "storyboarding",
+        "cinematic_direction",
+        "motion_design"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": true
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "pramaankatha-release-gate",
+      "path": ".agents/skills/pramaankatha-release-gate/SKILL.md",
+      "description": "Perform offline pre-release QA and create review packages for PramaanKatha; never publish or spend credits based on a skill invocation.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "quality_inspection",
+        "final_export"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": true
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "pramaankatha-research",
+      "path": ".agents/skills/pramaankatha-research/SKILL.md",
+      "description": "Use for PramaanKatha research, scripting, and production handoffs. Read owned performance and story intelligence, verify sources, and prepare original episodes with the existing animation engine.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [
+        "python3"
+      ],
+      "applicable_workflows": [
+        "mythological_research",
+        "source_verification",
+        "story_selection"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": true,
+        "has_tests": true,
+        "has_references": true
+      },
+      "known_limitations": "Requires local workspace context."
+    },
+    {
+      "name": "pramaankatha-self-improving",
+      "path": ".agents/skills/pramaankatha-self-improving/SKILL.md",
+      "description": "Learn reusable lessons from completed PramaanKatha tasks, verified QA results, repeated workflow friction, explicit user corrections, or approved devotional reel outcomes. Propose and evaluate narrowly scoped canonical skill improvements; do not activate for unrelated questions or routine tasks without new evidence.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "final_export"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": true
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "pramaankatha-self-repairing",
+      "path": ".agents/skills/pramaankatha-self-repairing/SKILL.md",
+      "description": "Diagnose and repair reproducible PramaanKatha project skill failures, stale generated skill copies, broken required references, invalid metadata, routing defects, or failing regression checks. Use when evidence shows a defect; avoid unrelated changes, blocked external prerequisites, and repeated repair loops.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "selective_repair"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": true
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "pramaankatha-sound-qa",
+      "path": ".agents/skills/pramaankatha-sound-qa/SKILL.md",
+      "description": "Validate music-first edit timing, audio quality and optional narration for PramaanKatha using decoded audio and listening evidence.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "narration_audio",
+        "quality_inspection"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": true
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "pramaankatha-story-research",
+      "path": ".agents/skills/pramaankatha-story-research/SKILL.md",
+      "description": "Research and write respectful, source-grounded devotional scripts, music-only concepts and religious storytelling for PramaanKatha. Use for factual or tradition-specific claims, not general engineering.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "mythological_research",
+        "source_verification",
+        "script_development"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": true
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "pramaankatha-visual-qa",
+      "path": ".agents/skills/pramaankatha-visual-qa/SKILL.md",
+      "description": "Review devotional reel frames and decoded motion for respectful depictions, mobile framing, continuity, temporal artifacts and reference fidelity.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "character_design",
+        "quality_inspection"
+      ],
+      "implementation_status": "verified",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": true
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "prime-codebase",
+      "path": ".agents/skills/prime-codebase/SKILL.md",
+      "description": "Primes the agent with deep codebase understanding by analyzing structure, architecture, documentation, and key files. Use when starting work on Reel Studio, at the beginning of a session, or when orienting before planning or implementing.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "rendering"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "reel-reanimate",
+      "path": ".agents/skills/reel-reanimate/SKILL.md",
+      "description": "Reverse-engineer, calibrate, and verify animations frame by frame into Reel Studio's pure TypeScript Canvas 2D engine. Use whenever creating or refining character locomotion, mudras, facial expressions, cloth dynamics, camera moves, or environmental physics (ocean waves, mist, divine auras). Derives mathematical motion specs (timing, easing, stagger, overshoot), compares activity curves, generates 3-column contact sheets (Reference | Render | Diff), and enforces strict code-only rendering invariants.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "character_design",
+        "cinematic_direction",
+        "motion_design"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    },
+    {
+      "name": "reel-viral-optimization",
+      "path": ".agents/skills/reel-viral-optimization/SKILL.md",
+      "description": "Data-driven growth, SEO, hook engineering, and audience retention optimization for Reel Studio YouTube Shorts and Reels. Integrates OpenSEO search data with first-party video analytics.",
+      "input_requirements": "Episode/task brief and workspace context",
+      "output_format": "Structured JSON/Markdown artifact or validated code/media",
+      "dependencies": [],
+      "applicable_workflows": [
+        "general"
+      ],
+      "implementation_status": "documented",
+      "validation_evidence": {
+        "has_skill_md": true,
+        "has_scripts": false,
+        "has_tests": false,
+        "has_references": false
+      },
+      "known_limitations": "No executable helper scripts; instruction-only skill."
+    }
+  ]
+}
