@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Searchable Motion Intelligence Library for PramaanKatha Canvas 2D Engine."""
+"""Searchable Motion Intelligence Library (V2) for PramaanKatha."""
 
 from __future__ import annotations
 
@@ -15,178 +15,46 @@ CATALOG_PATH = REPO_ROOT / "config" / "motion_intelligence.json"
 VALID_STATUSES = ("verified", "implemented", "experimental", "reference_only")
 
 TECHNIQUES: list[dict[str, Any]] = [
-    {
-        "id": "skeletal_two_bone_ik",
-        "name": "Analytical Two-Bone Inverse Kinematics",
-        "category": "character_movement",
-        "module": "src/renderer/animation/skeletal_rig.ts",
-        "status": "verified",
-        "description": "Law-of-cosines 2-bone IK solver with angular limits and ground foot contact.",
-        "story_use": "Natural arm reaches, bowing, crouching, and stance transitions without joint popping.",
-    },
-    {
-        "id": "inertial_tail_chain",
-        "name": "5-Bone Inertial Damped Tail Chain",
-        "category": "character_movement",
-        "module": "src/renderer/animation/skeletal_rig.ts",
-        "status": "verified",
-        "description": "Multi-bone delayed follow-through chain for Hanuman's tail and flowing appendages.",
-        "story_use": "Conveys weight, energy, and heroic readiness during stillness or leaps.",
-    },
-    {
-        "id": "deterministic_clock_phase",
-        "name": "Deterministic Frame-Locked Animation Clock",
-        "category": "character_movement",
-        "module": "src/renderer/animation/deterministic_clock.ts",
-        "status": "verified",
-        "description": "Pure frame-index timebase ensuring 100% reproducible headless renders.",
-        "story_use": "Guarantees zero jitter across distributed or cached scene renders.",
-    },
-    {
-        "id": "facial_expression_rig",
-        "name": "Parametric Brow, Eye & Mouth Expression Rig",
-        "category": "facial_expression",
-        "module": "src/renderer/characters/premium/face.ts",
-        "status": "verified",
-        "description": "Controls pupil gaze, blink cadence, brow tilt, and emotional mouth curvature.",
-        "story_use": "Communicates quiet doubt, awe, compassion, and resolve in close-ups.",
-    },
-    {
-        "id": "kishkindha_ocean_waves",
-        "name": "Layered Seashore Wave & Cliff Parallax",
-        "category": "environmental_animation",
-        "module": "src/renderer/environments/premium_kishkindha_seashore.ts",
-        "status": "verified",
-        "description": "Procedural undulating ocean swells, shore foam, and Mahendragiri cliff silhouettes.",
-        "story_use": "Establishes scale and isolation at the southern ocean before Hanuman's leap.",
-    },
-    {
-        "id": "vedic_hermitage_depth",
-        "name": "Vedic Hermitage Multi-Plane Environment",
-        "category": "environmental_animation",
-        "module": "src/renderer/environments/daily_environments/vedic_hermitage.ts",
-        "status": "implemented",
-        "description": "Layered ashram foliage, sacred fire, and architectural depth planes.",
-        "story_use": "Grounds Upanishadic and Puranic guru-shishya dialogues.",
-    },
-    {
-        "id": "camera_push_in_pan",
-        "name": "Motivated Slow Push-In & Camera Pan",
-        "category": "camera_movement",
-        "module": "src/renderer/scenes/hanuman_jambavan_benchmark.ts",
-        "status": "verified",
-        "description": "Smooth eased camera transform (translate + scale) locked to narrative beats.",
-        "story_use": "Draws viewer focus inward during emotional realization or elder counsel.",
-    },
-    {
-        "id": "multi_plane_parallax",
-        "name": "Foreground-Midground-Background Parallax",
-        "category": "parallax",
-        "module": "src/renderer/environments/premium_kishkindha_seashore.ts",
-        "status": "verified",
-        "description": "Differential horizontal/vertical scroll speeds across depth layers.",
-        "story_use": "Adds cinematic 2.5D depth without heavy 3D rendering.",
-    },
-    {
-        "id": "motivated_rim_lighting",
-        "name": "Motivated Rim Glow & Radial Atmosphere",
-        "category": "lighting",
-        "module": "src/renderer/illustration/lighting.ts",
-        "status": "verified",
-        "description": "Warm golden/amber radial gradients and character rim highlights.",
-        "story_use": "Marks spiritual awakening, divine presence, or dawn transformation.",
-    },
-    {
-        "id": "cinematic_vignette",
-        "name": "Radial Cinematic Vignette",
-        "category": "atmospheric_effects",
-        "module": "src/renderer/cinematography.ts",
-        "status": "verified",
-        "description": "Soft radial edge darkening to focus attention on central character action.",
-        "story_use": "Creates theatrical intimacy during emotional beats.",
-    },
-    {
-        "id": "divine_dust_motes",
-        "name": "Floating Divine Dust Motes & Flicker",
-        "category": "particles",
-        "module": "src/renderer/cinematography.ts",
-        "status": "verified",
-        "description": "Deterministic sinusoidal floating golden motes with alpha flicker.",
-        "story_use": "Adds living sacred atmosphere to temple, forest, and seashore scenes.",
-    },
-    {
-        "id": "devanagari_safe_captions",
-        "name": "Mobile Safe-Zone Devanagari & Hinglish Captions",
-        "category": "typography",
-        "module": "src/renderer/subtitles.ts",
-        "status": "verified",
-        "description": "Word-wrapped, high-contrast subtitle renderer respecting Instagram Reels safe zones.",
-        "story_use": "Ensures sound-off retention and legible Hindi/Hinglish narration captions.",
-    },
-    {
-        "id": "crossfade_iris_transition",
-        "name": "Motivated Luminance & Crossfade Transition",
-        "category": "scene_transitions",
-        "module": "src/renderer/scenes/daily_scenes/scenes_ramayana_six_beats.ts",
-        "status": "implemented",
-        "description": "Smooth alpha/luminance bridge between story beats.",
-        "story_use": "Connects memory flashbacks and temporal shifts seamlessly.",
-    },
-    {
-        "id": "cloth_drape_sway",
-        "name": "Secondary Cloth & Angavastra Sway",
-        "category": "morphing",
-        "module": "src/renderer/props/cloth_interaction.ts",
-        "status": "verified",
-        "description": "Bezier curve deformation for flowing dhoti, saree, and angavastra.",
-        "story_use": "Makes wind and character motion tangible in fabric.",
-    },
-    {
-        "id": "rule_of_thirds_framing",
-        "name": "Vertical 9:16 Rule-of-Thirds Staging",
-        "category": "cinematic_composition",
-        "module": "src/renderer/scenes/hanuman_jambavan_benchmark.ts",
-        "status": "verified",
-        "description": "1080x1920 composition balancing upper sky/atmosphere, midground character, and lower caption zone.",
-        "story_use": "Prevents UI overlap and maximizes visual clarity on mobile screens.",
-    },
-    {
-        "id": "emotional_stillness_pause",
-        "name": "Controlled Emotional Pause & Subtle Breathing",
-        "category": "emotional_emphasis",
-        "module": "src/renderer/animation/skeletal_rig.ts",
-        "status": "verified",
-        "description": "Low-amplitude chest/shoulder breathing and gaze shift before a major reveal.",
-        "story_use": "Creates contrast so the climax lands with emotional weight.",
-    },
-    {
-        "id": "heroic_leap_anticipation",
-        "name": "Crouch-to-Launch Anticipation & Follow-Through",
-        "category": "action_sequences",
-        "module": "src/renderer/animation/hanuman_pilot_timeline.ts",
-        "status": "verified",
-        "description": "Coiled crouch compression followed by upward extension and tail whip.",
-        "story_use": "Delivers kinetic payoff at story climax.",
-    },
-    {
-        "id": "silhouette_sun_halo",
-        "name": "Silhouette Reveal Against Solar/Divine Halo",
-        "category": "symbolic_storytelling",
-        "module": "src/renderer/scenes/hanuman_jambavan_benchmark.ts",
-        "status": "verified",
-        "description": "Backlit character silhouette framed against expanding golden orb.",
-        "story_use": "Symbolizes inner awakening and cosmic scale.",
-    },
+    # --- Locked Core Rigs & Skeletal ---
+    {"id": "skeletal_two_bone_ik", "name": "Analytical Two-Bone Inverse Kinematics", "category": "character_locomotion", "module": "src/renderer/animation/skeletal_rig.ts", "status": "verified", "rigs": ["hanuman_premium", "krishna_code"], "params": ["targetX", "targetY", "l1", "l2"], "suitability": "Arm reaches, bowing, stance transitions", "cpu_cost": "low"},
+    {"id": "inertial_tail_chain", "name": "5-Bone Inertial Damped Tail Chain", "category": "cloth_and_ornaments", "module": "src/renderer/animation/skeletal_rig.ts", "status": "verified", "rigs": ["hanuman_premium"], "params": ["tailCurl", "windSway"], "suitability": "Dynamic heroic follow-through", "cpu_cost": "low"},
+    {"id": "deterministic_clock_phase", "name": "Deterministic Frame-Locked Clock", "category": "time_progression", "module": "src/renderer/animation/deterministic_clock.ts", "status": "verified", "rigs": ["all"], "params": ["frame", "fps"], "suitability": "Reproducible headless frame rendering", "cpu_cost": "low"},
+    {"id": "facial_expression_rig", "name": "Parametric Brow, Eye & Mouth Rig", "category": "facial_acting", "module": "src/renderer/characters/premium/face.ts", "status": "verified", "rigs": ["hanuman_premium", "jambavan_premium", "yudhishthira_premium"], "params": ["blink", "gazeX", "gazeY", "browRaise", "determination"], "suitability": "Close-up emotional acting", "cpu_cost": "low"},
+    {"id": "emotional_stillness_pause", "name": "Breathing & Gaze Shift Emotional Pause", "category": "emotional_body_language", "module": "src/renderer/animation/skeletal_rig.ts", "status": "verified", "rigs": ["all"], "params": ["breathPhase"], "suitability": "Karuna & Shanta reflective beats", "cpu_cost": "low"},
+    {"id": "heroic_leap_anticipation", "name": "Crouch-to-Launch Anticipation & Follow-Through", "category": "flight_animation", "module": "src/renderer/animation/hanuman_pilot_timeline.ts", "status": "verified", "rigs": ["hanuman_premium"], "params": ["powerStance", "auraIntensity"], "suitability": "Veera climax & ocean leap", "cpu_cost": "low"},
+    {"id": "cloth_drape_sway", "name": "Bezier Cloth & Angavastra Wind Sway", "category": "cloth_and_ornaments", "module": "src/renderer/props/cloth_interaction.ts", "status": "verified", "rigs": ["krishna_code", "sudama_code", "hanuman_premium"], "params": ["windSway"], "suitability": "Fabric response to wind and motion", "cpu_cost": "low"},
+    {"id": "kishkindha_ocean_waves", "name": "Layered Seashore Wave & Cliff Parallax", "category": "water_and_ocean", "module": "src/renderer/environments/premium_kishkindha_seashore.ts", "status": "verified", "rigs": ["all"], "params": ["w", "h", "t"], "suitability": "Coastal & ocean crossing scenes", "cpu_cost": "medium"},
+    {"id": "vedic_hermitage_depth", "name": "Vedic Hermitage Multi-Plane Environment", "category": "temples_and_forests", "module": "src/renderer/environments/daily_environments/vedic_hermitage.ts", "status": "implemented", "rigs": ["upanishad_characters_premium"], "params": ["w", "h", "t"], "suitability": "Ashram & Upanishadic dialogues", "cpu_cost": "low"},
+    {"id": "palace_corridor_depth", "name": "Swarna Mandir & Palace Depth Planes", "category": "temples_and_forests", "module": "src/renderer/environments/palace.ts", "status": "implemented", "rigs": ["krishna_code", "sudama_code"], "params": ["w", "h"], "suitability": "Royal court & temple interiors", "cpu_cost": "low"},
+    {"id": "camera_push_in_pan", "name": "Motivated Slow Push-In & Camera Pan", "category": "cinematic_camera_movement", "module": "src/renderer/scenes/hanuman_jambavan_benchmark.ts", "status": "verified", "rigs": ["all"], "params": ["cameraScale", "cameraPanX", "cameraPanY"], "suitability": "Emotional focus & spatial reveal", "cpu_cost": "low"},
+    {"id": "multi_plane_parallax", "name": "Foreground-Midground-Background Parallax", "category": "parallax", "module": "src/renderer/environments/premium_kishkindha_seashore.ts", "status": "verified", "rigs": ["all"], "params": ["cameraPanX"], "suitability": "2.5D depth without 3D overhead", "cpu_cost": "low"},
+    {"id": "motivated_rim_lighting", "name": "Motivated Rim Glow & Radial Atmosphere", "category": "lighting_transitions", "module": "src/renderer/illustration/lighting.ts", "status": "verified", "rigs": ["all"], "params": ["intensity"], "suitability": "Divine awakening & dawn reveals", "cpu_cost": "low"},
+    {"id": "cinematic_vignette", "name": "Radial Cinematic Vignette", "category": "silhouette_reveals", "module": "src/renderer/cinematography.ts", "status": "verified", "rigs": ["all"], "params": ["intensity"], "suitability": "Theatrical focus on subject", "cpu_cost": "low"},
+    {"id": "divine_dust_motes", "name": "Floating Divine Dust Motes & Flicker", "category": "atmospheric_particles", "module": "src/renderer/cinematography.ts", "status": "verified", "rigs": ["all"], "params": ["motes", "t"], "suitability": "Sacred atmosphere in temples/forests", "cpu_cost": "low"},
+    {"id": "devanagari_safe_captions", "name": "Mobile Safe-Zone Devanagari Subtitles", "category": "dynamic_subtitles", "module": "src/renderer/subtitles.ts", "status": "verified", "rigs": ["all"], "params": ["cues", "currentTime"], "suitability": "Sound-off retention & Hindi/Hinglish captions", "cpu_cost": "low"},
+    # --- V2 Cloud Motion Library Extensions ---
+    {"id": "cosmic_starfield_twinkle", "name": "Deterministic Cosmic Starfield", "category": "cosmic_environments", "module": "cloud_engine/motion_library.ts", "status": "verified", "rigs": ["all"], "params": ["w", "h", "t", "count"], "suitability": "Dhruva tapasya & Vishwaroopa night skies", "cpu_cost": "low"},
+    {"id": "pole_star_beacon", "name": "Dhruva Nakshatra Radiant Star Flare", "category": "divine_manifestations", "module": "cloud_engine/motion_library.ts", "status": "verified", "rigs": ["all"], "params": ["x", "y", "t", "intensity"], "suitability": "Spiritual climax & celestial blessing", "cpu_cost": "low"},
+    {"id": "sacred_mandala_halo", "name": "Rotating 12-Petal Sacred Mandala Halo", "category": "sacred_symbolism", "module": "cloud_engine/motion_library.ts", "status": "verified", "rigs": ["all"], "params": ["cx", "cy", "radius", "t", "alpha"], "suitability": "Deity darshan & spiritual realization", "cpu_cost": "low"},
+    {"id": "forest_silhouette_parallax", "name": "Wind-Swaying Forest Canopy Silhouette", "category": "wind_and_vegetation", "module": "cloud_engine/motion_library.ts", "status": "verified", "rigs": ["all"], "params": ["w", "h", "t", "parallaxX", "baseColor"], "suitability": "Madhuvana, Dandaka forest & night chases", "cpu_cost": "low"},
+    {"id": "rain_and_lightning", "name": "Procedural Rain Streaks & Lightning Pulse", "category": "rain_and_thunderstorms", "module": "cloud_engine/motion_library.ts", "status": "verified", "rigs": ["all"], "params": ["w", "h", "t", "intensity"], "suitability": "Bhayanaka & Raudra storm sequences", "cpu_cost": "low"},
+    {"id": "rising_embers", "name": "Rising Fire Embers & Sparks", "category": "fire_and_smoke", "module": "cloud_engine/motion_library.ts", "status": "verified", "rigs": ["all"], "params": ["w", "h", "t", "count"], "suitability": "Havan, Lanka fire & battle intensity", "cpu_cost": "low"},
+    {"id": "flying_jatayu_silhouette", "name": "Articulated Wing-Flap Jatayu Flight Rig", "category": "flight_animation", "module": "cloud_engine/motion_library.ts", "status": "verified", "rigs": ["custom_jatayu"], "params": ["cx", "cy", "scale", "t", "wingFlap", "injured"], "suitability": "Jatayu aerial stand & wounded descent", "cpu_cost": "low"},
+    {"id": "pushpaka_chariot_flight", "name": "Pushpaka Vimana Aerial Chariot", "category": "epic_battle_sequences", "module": "cloud_engine/motion_library.ts", "status": "verified", "rigs": ["custom_chariot"], "params": ["cx", "cy", "scale", "t"], "suitability": "Ravana aerial confrontation", "cpu_cost": "low"},
+    {"id": "dynamic_arrow_trail", "name": "Glowing Astra/Arrow Trajectory Trail", "category": "weapon_choreography", "module": "cloud_engine/motion_library.ts", "status": "verified", "rigs": ["all"], "params": ["x1", "y1", "x2", "y2", "progress"], "suitability": "Archery & divine weapon exchange", "cpu_cost": "low"},
+    {"id": "scene_transition_overlay", "name": "Crossfade, Gold Iris & Ink Wipe Transitions", "category": "continuous_scene_transitions", "module": "cloud_engine/motion_library.ts", "status": "verified", "rigs": ["all"], "params": ["w", "h", "progress", "mode"], "suitability": "Motivated transitions between narrative beats", "cpu_cost": "low"},
+    {"id": "navarasa_color_lighting", "name": "9-Navarasa Emotional Palette & Camera Engine", "category": "flashbacks_and_visions", "module": "cloud_engine/navarasa_director.ts", "status": "verified", "rigs": ["all"], "params": ["rasa"], "suitability": "Automated emotional visual direction", "cpu_cost": "low"},
 ]
 
 
 def build_catalog(out_path: Path = CATALOG_PATH) -> dict[str, Any]:
     for t in TECHNIQUES:
-        mod_path = REPO_ROOT / t["module"]
-        t["module_exists"] = mod_path.is_file()
+        t["module_exists"] = (REPO_ROOT / t["module"]).is_file()
     payload = {
-        "schema_version": 1,
+        "schema_version": 2,
         "technique_count": len(TECHNIQUES),
+        "verified_count": sum(1 for t in TECHNIQUES if t["status"] == "verified"),
+        "implemented_count": sum(1 for t in TECHNIQUES if t["status"] == "implemented"),
         "categories": sorted({t["category"] for t in TECHNIQUES}),
         "techniques": TECHNIQUES,
     }
@@ -209,7 +77,7 @@ def search_techniques(query: str = "", category: str = "", status: str = "") -> 
         if st and st != t["status"].lower():
             continue
         if q:
-            hay = f"{t['id']} {t['name']} {t['category']} {t['description']} {t['story_use']}".lower()
+            hay = f"{t['id']} {t['name']} {t['category']} {t.get('suitability', '')}".lower()
             if q not in hay:
                 continue
         out.append(t)
@@ -217,30 +85,22 @@ def search_techniques(query: str = "", category: str = "", status: str = "") -> 
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="PramaanKatha Motion Intelligence Library")
-    parser.add_argument("query", nargs="?", default="", help="Search query")
+    parser = argparse.ArgumentParser(description="PramaanKatha Motion Intelligence Library (V2)")
+    parser.add_argument("query", nargs="?", default="")
     parser.add_argument("--category", default="")
     parser.add_argument("--status", default="", choices=("", *VALID_STATUSES))
-    parser.add_argument("--build", action="store_true", help="Rebuild config/motion_intelligence.json")
+    parser.add_argument("--build", action="store_true")
     parser.add_argument("--json", action="store_true")
     args = parser.parse_args(argv)
 
     if args.build:
         cat = build_catalog()
-        if args.json:
-            print(json.dumps({"technique_count": cat["technique_count"], "categories": cat["categories"]}, indent=2))
-        else:
-            print(f"[OK] Built motion intelligence catalog: {cat['technique_count']} techniques across {len(cat['categories'])} categories")
+        print(json.dumps({"technique_count": cat["technique_count"], "verified": cat["verified_count"], "categories": len(cat["categories"])}, indent=2))
         if not args.query and not args.category and not args.status:
             return 0
 
     matches = search_techniques(args.query, args.category, args.status)
-    if args.json:
-        print(json.dumps({"count": len(matches), "techniques": matches}, indent=2))
-    else:
-        print(f"Found {len(matches)} motion technique(s):")
-        for m in matches:
-            print(f"  - [{m['status']}] {m['name']} ({m['category']}) -> {m['module']}")
+    print(json.dumps({"count": len(matches), "techniques": matches}, indent=2) if args.json else "\n".join(f"- [{m['status']}] {m['name']} ({m['category']})" for m in matches))
     return 0
 
 

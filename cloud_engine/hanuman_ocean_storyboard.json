@@ -1,0 +1,24 @@
+{
+  "episode_id": "pk_hanuman_ocean_48s",
+  "story_id": "ramayana_hanuman_ocean_crossing",
+  "title": "Hanuman Crosses the Ocean and Faces Surasa",
+  "source": "Valmiki Ramayana, Sundara Kanda, Sarga 1",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_s": 48.0,
+  "ambience": "wind/coastal_ocean_wind.wav",
+  "sfx_events": [
+    {"rel_path": "impacts/monumental_launch_thud.wav", "start_s": 4.0, "volume": 0.55},
+    {"rel_path": "wind/deep_leap_whoosh.wav", "start_s": 8.2, "volume": 0.5}
+  ],
+  "cta_keyword": "KATHA",
+  "scenes": [
+    {"id": "s01", "start_s": 0.0, "duration_s": 8.0, "navarasa": "Veera", "camera": "mahendragiri_launch", "narration": "महेंद्र पर्वत से पवनपुत्र ने सौ योजन की छलांग लगाई।"},
+    {"id": "s02", "start_s": 8.0, "duration_s": 8.0, "navarasa": "Veera", "camera": "ocean_flight_pan", "narration": "समुद्र से मैनाक पर्वत उठे, पर हनुमान रुके नहीं।"},
+    {"id": "s03", "start_s": 16.0, "duration_s": 8.0, "navarasa": "Adbhuta", "camera": "surasa_confrontation", "narration": "राह में सुरसा ने विशाल रूप धरकर रास्ता रोका।"},
+    {"id": "s04", "start_s": 24.0, "duration_s": 8.0, "navarasa": "Adbhuta", "camera": "scale_shrink_wit", "narration": "बल नहीं, विनम्रता और बुद्धि से सुरसा को जीता।"},
+    {"id": "s05", "start_s": 32.0, "duration_s": 8.0, "navarasa": "Veera", "camera": "forward_surge", "narration": "सिंहिका की छाया को भेदकर लंका की ओर बढ़े।"},
+    {"id": "s06", "start_s": 40.0, "duration_s": 8.0, "navarasa": "Veera", "camera": "heroic_horizon", "narration": "सच्चा संकल्प हर बाधा पार करता है। कमेंट करें कथा।"}
+  ]
+}

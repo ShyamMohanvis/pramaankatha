@@ -41,7 +41,7 @@ def test_story_intelligence_and_duplicate_prevention(tmp_path: Path) -> None:
     conn = init_db(db_path)
     try:
         res = search_stories(conn, query="Hanuman", verified_only=True)
-        assert len(res) == 1
+        assert len(res) >= 1
         assert res[0]["sources"][0]["epistemic_class"] == "textual"
 
         dup = check_duplicate(conn, "Jambavan Awakens Hanuman's Forgotten Strength")

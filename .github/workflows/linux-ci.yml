@@ -2,7 +2,7 @@ name: PramaanKatha Linux Verification & Benchmark
 
 on:
   push:
-    branches: [main, prod-hardening]
+    branches: [main, prod-hardening, intelligence-v2]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -44,17 +44,21 @@ jobs:
           ./pk preflight
           ./pk doctor
 
-      - name: Run Cloud Engine Tests & Animation Lock Check
+      - name: Run All V2, Security, Cloud Engine & Rig Tests
         run: |
-          python -m pytest tests/test_cloud_engine.py -v
+          python -m pytest tests/test_intelligence_v2.py tests/test_security_v2.py tests/test_cloud_engine.py tests/test_ramayana_rig.py -v
           python tools/verify_animation_lock.py
           npm run check
 
-      - name: Verify Skill Router, Story Intelligence & Motion Intelligence
+      - name: Verify Skill Router, Story Corpus, Motion Intel, Voice & Trending Audio
         run: |
-          ./pk route storytelling
+          ./pk route narration_audio
+          ./pk research --seed
           ./pk research Hanuman --verified-only
-          ./pk intel camera --status verified
+          ./pk intel dhruva --status verified
+          python scripts/trending_audio.py seed
+          python scripts/trending_audio.py rank --navarasa Veera --story-type heroic
+          python scripts/voice_intelligence.py benchmark-pronunciation
 
       - name: Run 48s Full HD Production Benchmark & QA
         run: python scripts/run_production_benchmark.py --skip-seq-par --out-dir /tmp/ci_bench
